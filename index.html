@@ -1,0 +1,2505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BABUSHKA BY MAKHOSI — Dehradun Vivid Runway & All-Season Fashion (₹)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #12061c;
+      color: #fff8f2;
+      margin: 0;
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+    }
+    .font-luxury { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-runway { font-family: 'Syne', sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    #vivid-wallpaper-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .glass-vivid {
+      background: rgba(29, 10, 44, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 222, 89, 0.36);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .glass-vivid:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 48px rgba(255, 42, 133, 0.26), 0 10px 28px rgba(0, 229, 255, 0.16);
+      border-color: rgba(255, 94, 158, 0.78);
+    }
+
+    .vivid-card {
+      background: linear-gradient(145deg, rgba(44, 15, 62, 0.93), rgba(19, 7, 30, 0.96));
+      border: 1px solid rgba(255, 138, 0, 0.34);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+    }
+
+    .vivid-gradient-text {
+      background: linear-gradient(95deg, #ffde59 0%, #ff3b8d 34%, #00f5d4 68%, #c084fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-lime-text {
+      background: linear-gradient(90deg, #ffe066 0%, #ff8a00 50%, #ff3b8d 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .vivid-btn {
+      background: linear-gradient(135deg, #ff2a85 0%, #ff8a00 52%, #7c3aed 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(255, 42, 133, 0.38);
+      transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    }
+    .vivid-btn:hover {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px rgba(255, 138, 0, 0.45);
+    }
+    .vivid-btn:active { transform: scale(0.98); }
+
+    .cyan-btn {
+      background: linear-gradient(135deg, #00e5ff 0%, #3b82f6 52%, #d946ef 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(0, 229, 255, 0.32);
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+    .cyan-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+    .store-page { display: none; }
+    .store-page.active { display: block; animation: pageFadeIn 0.25s ease; }
+    @keyframes pageFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .scale-bar-fill { transition: width 0.25s ease; }
+
+    @keyframes floatSlowA {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(1.4deg); }
+    }
+    @keyframes floatSlowB {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(-1.6deg); }
+    }
+    @keyframes floatSlowC {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-7px) scale(1.025); }
+    }
+    .float-a { animation: floatSlowA 4.5s ease-in-out infinite; }
+    .float-b { animation: floatSlowB 5.3s ease-in-out infinite; }
+    .float-c { animation: floatSlowC 4.9s ease-in-out infinite; }
+
+    @keyframes babushkaGroove {
+      0%, 100% { transform: translateY(0px) rotate(-4deg) scale(1); }
+      25% { transform: translateY(-7px) rotate(4deg) scale(1.05); }
+      50% { transform: translateY(0px) rotate(-4deg) scale(0.98); }
+      75% { transform: translateY(-8px) rotate(4deg) scale(1.05); }
+    }
+    @keyframes babushkaArmLeft {
+      0%, 100% { transform: rotate(4deg); transform-origin: 26px 46px; }
+      50% { transform: rotate(-34deg); transform-origin: 26px 46px; }
+    }
+    @keyframes babushkaArmRight {
+      0%, 100% { transform: rotate(-4deg); transform-origin: 54px 46px; }
+      50% { transform: rotate(34deg); transform-origin: 54px 46px; }
+    }
+    @keyframes babushkaFootLeft {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-5px) rotate(-8deg); }
+    }
+    @keyframes babushkaFootRight {
+      0%, 100% { transform: translateY(-5px) rotate(8deg); }
+      50% { transform: translateY(0px) rotate(0deg); }
+    }
+    @keyframes babushkaRoam {
+      0%, 100% { transform: translate(0px, 0px); }
+      25% { transform: translate(-14px, -7px); }
+      50% { transform: translate(-5px, 3px); }
+      75% { transform: translate(-18px, -5px); }
+    }
+
+    .babushka-body-groove { animation: babushkaGroove 1.25s ease-in-out infinite; }
+    .babushka-arm-l { animation: babushkaArmLeft 0.62s ease-in-out infinite; }
+    .babushka-arm-r { animation: babushkaArmRight 0.62s ease-in-out infinite; }
+    .babushka-foot-l { animation: babushkaFootLeft 0.62s ease-in-out infinite; }
+    .babushka-foot-r { animation: babushkaFootRight 0.62s ease-in-out infinite; }
+    .babushka-roaming-btn { animation: babushkaRoam 6.2s ease-in-out infinite; }
+  </style>
+</head>
+<body>
+  <canvas id="vivid-wallpaper-canvas"></canvas>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-banner" class="hidden fixed top-20 right-4 z-[60] vivid-card border-2 border-[#ff5e9e] rounded-2xl px-4 py-3 shadow-2xl max-w-xs text-xs font-bold text-white"></div>
+
+  <!-- Top Announcement Strip -->
+  <div class="relative z-20 bg-gradient-to-r from-[#ff2a85] via-[#ff8a00] to-[#7c3aed] text-white text-[11px] sm:text-xs py-2 px-4 font-bold">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="bg-black/35 text-[#ffe066] text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase">Dehradun • ₹ INR</span>
+        <span>Makhosi’s Runway & Street Atelier • COD & Express Dispatch in Dehradun & Pan-India • WhatsApp: +91 95574 75667</span>
+      </div>
+      <div class="flex items-center gap-4 text-white/95">
+        <a href="https://www.instagram.com/babushka_boi2.0?gwpx=NTZ2ZDhtamx6eWhv" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#ffe066]">
+          @babushka_boi2.0 on IG ↗
+        </a>
+        <span class="hidden sm:inline">✦ Babushka AI Stylist</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Marketplace Header -->
+  <header class="sticky top-0 z-30 bg-[#170824]/92 backdrop-blur-xl border-b border-[#ff8a00]/35">
+    <div class="max-w-7xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-3">
+      <a href="?page=home" onclick="onPageLink(event, 'home')" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#ff2a85] via-[#ffe066] to-[#00e5ff] flex items-center justify-center text-[#12061c] font-runway text-xl font-extrabold shadow-lg">
+          B
+        </div>
+        <div>
+          <span class="font-runway text-xl sm:text-2xl font-extrabold vivid-gradient-text tracking-wider leading-none block">BABUSHKA</span>
+          <span class="text-[9px] uppercase tracking-[0.22em] text-[#ffe066] font-extrabold block">By Makhosi • Dehradun</span>
+        </div>
+      </a>
+
+      <div class="hidden lg:flex flex-1 max-w-xl items-center bg-[#28103d] border border-[#ff70a6]/45 focus-within:border-[#ffde59] rounded-full px-4 py-1.5 shadow-inner">
+        <span class="text-sm mr-2 text-[#ffde59]">🔍</span>
+        <input
+          id="marketplace-search-input"
+          type="text"
+          oninput="handleMarketplaceSearch(this.value)"
+          placeholder="Search winter coats, motif knits, summer linen, spring street, formal, party, runway..."
+          class="w-full bg-transparent text-xs sm:text-sm text-white placeholder-[#e9d5ff] focus:outline-none"
+        />
+        <button onclick="clearMarketplaceSearch()" class="text-[11px] font-bold text-[#ffd166] hover:text-white ml-2">Clear</button>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="openOrdersModal()" class="hidden sm:flex bg-[#28103d] hover:bg-[#3a1759] border border-[#00e5ff]/50 text-white text-xs font-extrabold px-3 py-2 rounded-full transition items-center gap-1.5">
+          <span>📦</span>
+          <span>Orders (<span id="orders-count-badge">0</span>)</span>
+        </button>
+
+        <button onclick="openWishlistModal()" class="bg-[#28103d] hover:bg-[#3a1759] border border-[#ff5e9e]/50 text-white text-xs font-extrabold px-3 py-2 rounded-full transition flex items-center gap-1">
+          <span class="text-[#ff5e9e]">♥</span>
+          <span id="wishlist-count-badge">0</span>
+        </button>
+
+        <a href="?page=cart" onclick="onPageLink(event, 'cart')" class="vivid-btn text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full flex items-center gap-1.5">
+          <span>🛍️</span>
+          <span>Bag (<span class="cart-count-badge">0</span>)</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobile Search -->
+    <div class="lg:hidden px-3 pb-2.5">
+      <div class="flex items-center bg-[#28103d] border border-[#ff70a6]/45 rounded-full px-3.5 py-1.5">
+        <span class="text-xs mr-2 text-[#ffde59]">🔍</span>
+        <input
+          id="marketplace-search-input-mobile"
+          type="text"
+          oninput="handleMarketplaceSearch(this.value)"
+          placeholder="Search men & women trending wear in ₹..."
+          class="w-full bg-transparent text-xs text-white placeholder-[#e9d5ff] focus:outline-none"
+        />
+      </div>
+    </div>
+
+    <!-- Department Navigation Bar -->
+    <nav class="border-t border-white/10 bg-[#12061d]/92">
+      <div class="max-w-7xl mx-auto px-3 sm:px-5 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar text-xs font-bold">
+        <a href="?page=home" data-nav-page="home" onclick="onPageLink(event, 'home')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition vivid-btn text-white">Home & Runway</a>
+        <a href="?page=winter-coats" data-nav-page="winter-coats" onclick="onPageLink(event, 'winter-coats')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Winter Coats & Knits</a>
+        <a href="?page=summer-resort" data-nav-page="summer-resort" onclick="onPageLink(event, 'summer-resort')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Summer & Resort</a>
+        <a href="?page=spring-street" data-nav-page="spring-street" onclick="onPageLink(event, 'spring-street')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Spring & Streetwear</a>
+        <a href="?page=formal-tailoring" data-nav-page="formal-tailoring" onclick="onPageLink(event, 'formal-tailoring')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Formal Tailoring</a>
+        <a href="?page=casual-everyday" data-nav-page="casual-everyday" onclick="onPageLink(event, 'casual-everyday')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Casual & Lounge</a>
+        <a href="?page=party-club" data-nav-page="party-club" onclick="onPageLink(event, 'party-club')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Party & Nightlife</a>
+        <a href="?page=fashion-shows" data-nav-page="fashion-shows" onclick="onPageLink(event, 'fashion-shows')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Fashion Shows & Editorial</a>
+        <a href="?page=stylist-lookbook" data-nav-page="stylist-lookbook" onclick="onPageLink(event, 'stylist-lookbook')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Star Style & AI Lab</a>
+        <a href="?page=cart" data-nav-page="cart" onclick="onPageLink(event, 'cart')" class="nav-page-link px-3.5 py-1.5 rounded-full whitespace-nowrap transition bg-[#28103d] text-[#fff8f2] hover:bg-[#3c185c]">Bag & ₹ Checkout</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Live Search Results Drawer -->
+  <div id="search-results-panel" class="hidden relative z-20 max-w-7xl mx-auto px-3 sm:px-5 pt-4">
+    <div class="glass-vivid rounded-3xl p-4 sm:p-5 space-y-3">
+      <div class="flex items-center justify-between">
+        <span id="search-results-count" class="text-xs font-extrabold uppercase tracking-wider text-[#ffde59]">Search Results</span>
+        <button onclick="clearMarketplaceSearch()" class="text-xs font-bold text-[#ff5e9e] hover:underline">Close Search ✕</button>
+      </div>
+      <div id="search-results-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+    </div>
+  </div>
+
+  <!-- ==================== HOME PAGE (?page=home) ==================== -->
+  <section id="page-home" class="store-page active relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10 space-y-10">
+    <!-- Hero Showcase + Vivid Runway Cards -->
+    <div class="glass-vivid rounded-3xl p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center relative overflow-hidden">
+      <div class="lg:col-span-7 space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="hero-slide-badge" class="inline-block text-[11px] uppercase tracking-[0.2em] bg-[#ff2a85]/25 border border-[#ff70a6]/65 text-[#ffe066] px-3.5 py-1 rounded-full font-extrabold">
+            ✦ Makhosi (@babushka_boi2.0) • Dehradun Runway Edit
+          </span>
+          <span class="inline-block text-[11px] uppercase tracking-[0.14em] bg-[#00e5ff]/20 border border-[#00e5ff]/60 text-[#00f5d4] px-3 py-1 rounded-full font-extrabold">
+            Drop Timer: <span id="flash-countdown">04:55:40</span>
+          </span>
+        </div>
+
+        <h1 id="hero-slide-title" class="font-runway text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05] text-white">
+          BOLD <span class="vivid-gradient-text italic">ALL-SEASON</span> FASHION FOR MEN & WOMEN.
+        </h1>
+        <p id="hero-slide-desc" class="text-sm sm:text-base text-[#f5ebff] leading-relaxed max-w-2xl">
+          Curated by <strong>Makhosi</strong> in <strong>Dehradun</strong>—from statement winter coats, motif knits & layered streetwear to breezy summer fits, sharp formals, electric party looks, and fashion-show pieces, styled by <strong>Babushka AI</strong> in Indian Rupees (₹).
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button id="hero-slide-cta" onclick="redirectToPage('winter-coats')" class="vivid-btn font-extrabold px-6 py-3 rounded-full text-xs sm:text-sm">
+            Shop Winter Coats & Knits →
+          </button>
+          <button onclick="redirectToPage('fashion-shows')" class="cyan-btn font-extrabold px-5 py-3 rounded-full text-xs sm:text-sm">
+            Runway & Fashion Shows ✦
+          </button>
+          <button onclick="askBabushkaQuick('Give me a celebrity red carpet & runway styling breakdown for a winter gala')" class="bg-[#2c1044] hover:bg-[#3f1761] border border-[#ffde59]/55 text-[#ffe066] font-extrabold px-5 py-3 rounded-full text-xs sm:text-sm transition">
+            Ask Babushka AI Stylist
+          </button>
+        </div>
+
+        <!-- Floating Vivid Style Pillars -->
+        <div class="grid grid-cols-3 gap-3 pt-3">
+          <div onclick="openProductQuickView('winter-coats', 0)" class="float-a vivid-card rounded-2xl p-2.5 flex items-center gap-2.5 cursor-pointer hover:border-[#ff5e9e]">
+            <svg viewBox="0 0 64 64" class="w-11 h-11 shrink-0">
+              <defs>
+                <linearGradient id="coatGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#ff2a85"/>
+                  <stop offset="100%" stop-color="#ff8a00"/>
+                </linearGradient>
+              </defs>
+              <path d="M18 10 L26 10 L32 24 L38 10 L46 10 L53 56 L11 56 Z" fill="url(#coatGrad)" stroke="#ffe066" stroke-width="2"/>
+            </svg>
+            <div class="leading-tight">
+              <span class="text-[10px] font-extrabold text-[#ffe066] block">Winter Coats</span>
+              <span class="text-xs font-bold text-white">From ₹1,799</span>
+            </div>
+          </div>
+
+          <div onclick="openProductQuickView('party-club', 0)" class="float-b vivid-card rounded-2xl p-2.5 flex items-center gap-2.5 cursor-pointer hover:border-[#00e5ff]">
+            <svg viewBox="0 0 64 64" class="w-11 h-11 shrink-0">
+              <defs>
+                <linearGradient id="partyGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#00e5ff"/>
+                  <stop offset="100%" stop-color="#c084fc"/>
+                </linearGradient>
+              </defs>
+              <polygon points="32,8 50,24 42,56 22,56 14,24" fill="url(#partyGrad)" stroke="#ff5e9e" stroke-width="2"/>
+            </svg>
+            <div class="leading-tight">
+              <span class="text-[10px] font-extrabold text-[#00f5d4] block">Party & Club</span>
+              <span class="text-xs font-bold text-white">From ₹1,499</span>
+            </div>
+          </div>
+
+          <div onclick="openProductQuickView('fashion-shows', 0)" class="float-c vivid-card rounded-2xl p-2.5 flex items-center gap-2.5 cursor-pointer hover:border-[#ffe066]">
+            <svg viewBox="0 0 64 64" class="w-11 h-11 shrink-0">
+              <defs>
+                <linearGradient id="runwayGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#ffe066"/>
+                  <stop offset="100%" stop-color="#ff2a85"/>
+                </linearGradient>
+              </defs>
+              <rect x="14" y="10" width="36" height="44" rx="10" fill="url(#runwayGrad)" stroke="#ffffff" stroke-width="2"/>
+              <circle cx="32" cy="32" r="8" fill="#170824"/>
+            </svg>
+            <div class="leading-tight">
+              <span class="text-[10px] font-extrabold text-[#ff5e9e] block">Runway Edit</span>
+              <span class="text-xs font-bold text-white">From ₹2,799</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 pt-2">
+          <button onclick="setHeroSlide(0)" class="hero-dot h-2.5 w-8 rounded-full bg-[#ff5e9e] transition-all"></button>
+          <button onclick="setHeroSlide(1)" class="hero-dot h-2.5 w-2.5 rounded-full bg-white/35 transition-all"></button>
+          <button onclick="setHeroSlide(2)" class="hero-dot h-2.5 w-2.5 rounded-full bg-white/35 transition-all"></button>
+        </div>
+      </div>
+
+      <!-- Featured Runway Drops & Instant Quick-View Cards -->
+      <div class="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
+        <div class="vivid-card rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-[#ffde59] transition">
+          <div class="cursor-pointer" onclick="openProductQuickView('winter-coats', 0)">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-extrabold uppercase tracking-wider bg-[#ff2a85] text-white px-2 py-0.5 rounded-full">WINTER DROP</span>
+              <span class="text-[10px] font-bold text-[#ffd166]">4.9 ★ (1,920,400+ style fans)</span>
+            </div>
+            <h3 class="font-luxury text-2xl font-bold text-white leading-tight mt-1">Obsidian Double-Breasted Trench Coat</h3>
+            <p class="text-xs text-[#e9d5ff]">Structured winter overcoat • Unisex layering icon</p>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-[11px] line-through text-[#c4b5fd] block">₹4,499</span>
+            <span class="font-runway text-2xl font-extrabold gold-lime-text block leading-none">₹2,899</span>
+            <button onclick="openProductQuickView('winter-coats', 0)" class="mt-1.5 text-[11px] font-extrabold text-[#00f5d4] hover:underline">Quick View →</button>
+          </div>
+        </div>
+
+        <div class="vivid-card rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-[#00e5ff] transition">
+          <div class="cursor-pointer" onclick="openProductQuickView('winter-coats', 1)">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-extrabold uppercase tracking-wider bg-[#00e5ff] text-[#12061c] px-2 py-0.5 rounded-full">SIGNATURE KNIT</span>
+              <span class="text-[10px] font-bold text-[#ffd166]">5.0 ★ (2,140,800+ style fans)</span>
+            </div>
+            <h3 class="font-luxury text-2xl font-bold text-white leading-tight mt-1">Golden Motif Jacquard Knit Sweater</h3>
+            <p class="text-xs text-[#e9d5ff]">Warm gold & espresso motif knit • Crisp collar pairing</p>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-[11px] line-through text-[#c4b5fd] block">₹2,699</span>
+            <span class="font-runway text-2xl font-extrabold gold-lime-text block leading-none">₹1,799</span>
+            <button onclick="openProductQuickView('winter-coats', 1)" class="mt-1.5 text-[11px] font-extrabold text-[#ff5e9e] hover:underline">Quick View →</button>
+          </div>
+        </div>
+
+        <div class="vivid-card rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-[#ff5e9e] transition">
+          <div class="cursor-pointer" onclick="openProductQuickView('fashion-shows', 0)">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-extrabold uppercase tracking-wider bg-[#ffde59] text-[#12061c] px-2 py-0.5 rounded-full">RUNWAY STAGE</span>
+              <span class="text-[10px] font-bold text-[#00f5d4]">4.9 ★ (1,180,250+ style fans)</span>
+            </div>
+            <h3 class="font-luxury text-2xl font-bold text-white leading-tight mt-1">Prismatic Sherpa & Wide-Leg Editorial Look</h3>
+            <p class="text-xs text-[#e9d5ff]">Plush shearling jacket + relaxed tailored trousers</p>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="font-runway text-xl font-extrabold gold-lime-text block">₹3,499</span>
+            <button onclick="openProductQuickView('fashion-shows', 0)" class="mt-1.5 text-[11px] font-extrabold text-[#ffe066] hover:underline">Style & Buy →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trending Across Dehradun & India Grid -->
+    <div class="space-y-4">
+      <div class="flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-[#ff5e9e] font-extrabold">Men & Women • All Seasons</span>
+          <h2 class="font-runway text-2xl sm:text-4xl font-extrabold text-white">Trending Now in ₹ Rupees</h2>
+        </div>
+        <button onclick="redirectToPage('cart')" class="text-xs font-extrabold text-[#ffe066] hover:underline">
+          Proceed to Bag (<span class="cart-count-badge">0</span>) →
+        </button>
+      </div>
+      <div id="trending-picks-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+
+    <!-- All 8 Fashion Departments Grid -->
+    <div class="space-y-4">
+      <div>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-[#00f5d4] font-extrabold">Complete Wardrobe & Occasion Edit</span>
+        <h2 class="font-runway text-2xl sm:text-4xl font-extrabold text-white">Explore All 8 Fashion Collections</h2>
+      </div>
+      <div id="home-pages-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+
+    <!-- Celebrity & Star Occasion Styling Preview on Home -->
+    <div class="glass-vivid rounded-3xl p-5 sm:p-8 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-white/15 pb-4">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-[#ffde59] font-extrabold">Celebrity & Red Carpet Inspiration</span>
+          <h3 class="font-runway text-2xl sm:text-4xl font-extrabold text-white">How Top Stars Dress by Occasion</h3>
+        </div>
+        <button onclick="redirectToPage('stylist-lookbook')" class="cyan-btn text-xs font-extrabold px-4 py-2 rounded-full">
+          Open Full Star Styling & AI Lab →
+        </button>
+      </div>
+      <div id="home-star-examples-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+
+    <!-- Home Customer Reviews Showcase -->
+    <div id="home-reviews-section" class="glass-vivid rounded-3xl p-5 sm:p-8 space-y-5"></div>
+  </section>
+
+  <!-- ==================== DEPARTMENT & STYLING PAGES ==================== -->
+  <section id="page-winter-coats" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+  <section id="page-summer-resort" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+  <section id="page-spring-street" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+  <section id="page-formal-tailoring" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+  <section id="page-casual-everyday" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+  <section id="page-party-club" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+  <section id="page-fashion-shows" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10"></section>
+
+  <!-- ==================== STAR STYLE & BABUSHKA AI STYLING LAB (?page=stylist-lookbook) ==================== -->
+  <section id="page-stylist-lookbook" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <a href="?page=home" onclick="onPageLink(event, 'home')" class="text-xs text-[#ffe066] hover:underline font-bold mb-1 inline-block">← Back to Home</a>
+        <h2 class="font-runway text-3xl sm:text-5xl font-extrabold text-white">Star Occasion Styling & <span class="vivid-gradient-text">Babushka AI Lab</span></h2>
+        <p class="text-xs sm:text-sm text-[#e9d5ff] mt-1">See how top icons dress for galas, film festivals, concerts, airport fits, cocktail nights & fashion weeks—then add pieces in ₹ Rupees.</p>
+      </div>
+      <button onclick="toggleBabushkaChat(true)" class="vivid-btn text-xs font-extrabold px-5 py-2.5 rounded-full">
+        ✦ Chat Live with Babushka AI
+      </button>
+    </div>
+
+    <!-- Interactive Occasion & Star Style Matrix -->
+    <div class="glass-vivid rounded-3xl p-5 sm:p-7 space-y-5">
+      <div class="flex flex-wrap gap-2" id="star-occasion-tabs"></div>
+      <div id="star-lookbook-cards" class="grid md:grid-cols-3 gap-5"></div>
+    </div>
+
+    <!-- Interactive Outfit Formula Builder -->
+    <div class="glass-vivid rounded-3xl p-5 sm:p-7 grid lg:grid-cols-12 gap-6 items-start">
+      <div class="lg:col-span-6 space-y-4">
+        <span class="text-[11px] uppercase tracking-[0.2em] text-[#00f5d4] font-extrabold">Custom Styling Formula</span>
+        <h3 class="font-runway text-2xl sm:text-3xl font-extrabold text-white">Build Your Occasion Look</h3>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-[#ffd166] mb-1">Occasion</label>
+            <select id="builder-occasion" onchange="updateOutfitBuilder()" class="w-full bg-[#28103d] border border-white/25 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white font-semibold focus:outline-none">
+              <option value="Red Carpet & Fashion Show">Red Carpet & Fashion Show</option>
+              <option value="Winter Mountain Getaway (Dehradun / Mussoorie)">Winter Mountain Getaway (Dehradun / Mussoorie)</option>
+              <option value="Summer Pool & Resort Party">Summer Pool & Resort Party</option>
+              <option value="Cocktail / Sangeet / Nightclub">Cocktail / Sangeet / Nightclub</option>
+              <option value="Executive & Creative Boardroom">Executive & Creative Boardroom</option>
+              <option value="Streetwear Reel & Airport Fit">Streetwear Reel & Airport Fit</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-[#ffd166] mb-1">Vibe & Color Energy</label>
+            <select id="builder-vibe" onchange="updateOutfitBuilder()" class="w-full bg-[#28103d] border border-white/25 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white font-semibold focus:outline-none">
+              <option value="Electric Neon & Jewel Maximalism">Electric Neon & Jewel Maximalism</option>
+              <option value="Editorial Gold, Crimson & Cobalt">Editorial Gold, Crimson & Cobalt</option>
+              <option value="High-Contrast Monochrome + Pop Accent">High-Contrast Monochrome + Pop Accent</option>
+              <option value="Rich Emerald, Magenta & Champagne">Rich Emerald, Magenta & Champagne</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#ffd166] mb-1">Who Are You Styling?</label>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" onclick="setBuilderGender('Men')" id="gender-btn-Men" class="py-2 rounded-xl text-xs font-extrabold vivid-btn">Men</button>
+            <button type="button" onclick="setBuilderGender('Women')" id="gender-btn-Women" class="py-2 rounded-xl text-xs font-extrabold bg-[#28103d] border border-white/20 text-white">Women</button>
+            <button type="button" onclick="setBuilderGender('Unisex / Couple')" id="gender-btn-Unisex / Couple" class="py-2 rounded-xl text-xs font-extrabold bg-[#28103d] border border-white/20 text-white">Unisex / Couple</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="outfit-builder-result" class="lg:col-span-6 vivid-card rounded-2xl p-5 space-y-3 border border-[#ffde59]/45"></div>
+    </div>
+
+    <div id="stylist-reviews-section" class="glass-vivid rounded-3xl p-5 sm:p-8 space-y-5"></div>
+  </section>
+
+  <!-- ==================== CHECKOUT BAG PAGE (?page=cart) ==================== -->
+  <section id="page-cart" class="store-page relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-7 sm:py-10 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+      <div>
+        <a href="?page=home" onclick="onPageLink(event, 'home')" class="text-xs text-[#ffe066] hover:underline font-bold mb-1 inline-block">← Continue Shopping</a>
+        <h2 class="font-runway text-3xl sm:text-5xl font-extrabold text-white">Your Bag & ₹ Checkout</h2>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="openOrdersModal()" class="bg-[#28103d] hover:bg-[#3a1759] border border-[#00e5ff]/50 text-white text-xs font-extrabold px-4 py-2.5 rounded-xl transition">
+          Orders (<span id="orders-count-badge-cart">0</span>)
+        </button>
+        <button onclick="clearCartItems()" class="bg-[#28103d] hover:bg-[#3a1759] border border-[#ff5e9e]/50 text-[#ff8ab8] text-xs font-bold px-4 py-2.5 rounded-xl transition">
+          Clear Bag
+        </button>
+      </div>
+    </div>
+
+    <div class="glass-vivid rounded-3xl p-5 sm:p-8 grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="space-y-3.5">
+          <h3 class="font-luxury text-3xl font-bold text-white border-b border-white/15 pb-2.5">
+            Items in Bag (<span class="cart-count-badge">0</span>)
+          </h3>
+          <div id="cart-contents-list" class="space-y-3 min-h-[120px]"></div>
+        </div>
+
+        <div id="placed-order-slip-container"></div>
+      </div>
+
+      <div class="lg:col-span-5 vivid-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between space-y-5">
+        <div class="space-y-3.5">
+          <h3 class="font-luxury text-3xl font-bold text-white border-b border-white/15 pb-2">
+            Dehradun & India Delivery Details
+          </h3>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-[#ffd166] mb-1">Full Name *</label>
+              <input id="checkout-full-name" type="text" placeholder="Your full name" class="w-full bg-[#170824] border border-white/25 focus:border-[#ffde59] rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-[#ffd166] mb-1">Phone / WhatsApp *</label>
+              <input id="checkout-phone" type="tel" placeholder="+91 98XXX XXXXX" class="w-full bg-[#170824] border border-white/25 focus:border-[#ffde59] rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-[#ffd166] mb-1">Delivery Zone *</label>
+            <select id="checkout-zone" class="w-full bg-[#170824] border border-white/25 focus:border-[#ffde59] rounded-xl px-3.5 py-2.5 text-sm text-white font-semibold focus:outline-none">
+              <option value="Dehradun — Rajpur Road / Pacific Mall / Jakhan">Dehradun — Rajpur Road / Pacific Mall / Jakhan</option>
+              <option value="Dehradun — Clement Town / Subhash Nagar / ISBT">Dehradun — Clement Town / Subhash Nagar / ISBT</option>
+              <option value="Dehradun — Vasant Vihar / Ballupur / Prem Nagar">Dehradun — Vasant Vihar / Ballupur / Prem Nagar</option>
+              <option value="Uttarakhand — Mussoorie / Rishikesh / Haridwar">Uttarakhand — Mussoorie / Rishikesh / Haridwar</option>
+              <option value="Delhi NCR — Connaught Place / Saket / Gurugram / Noida">Delhi NCR — Connaught Place / Saket / Gurugram / Noida</option>
+              <option value="Pan-India Express Shipping (Mumbai, Bengaluru, Chandigarh, Jaipur & More)">Pan-India Express Shipping (Mumbai, Bengaluru, Chandigarh, Jaipur & More)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-[#ffd166] mb-1">Full Street / House / Flat Address *</label>
+            <textarea id="checkout-street-address" rows="2" placeholder="House/flat no., lane/colony, landmark, city, PIN code..." class="w-full bg-[#170824] border border-white/25 focus:border-[#ffde59] rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none"></textarea>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-[#ffd166] mb-1">Size / Fit Notes / Occasion Date</label>
+            <input id="checkout-notes" type="text" placeholder="Preferred size, styling request, or event date..." class="w-full bg-[#170824] border border-white/25 focus:border-[#ffde59] rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none">
+          </div>
+
+          <div class="bg-[#ff2a85]/15 border border-[#ff70a6]/55 rounded-2xl p-3.5">
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="flex items-center gap-2.5 text-sm font-extrabold text-white">
+                <input id="payment-mode-cod" type="radio" name="paymentMode" value="Cash / UPI on Delivery (INR ₹)" checked class="accent-[#ff5e9e] w-4 h-4">
+                <span>💵 Cash / UPI on Delivery (INR ₹)</span>
+              </span>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider bg-[#ffde59] text-[#170824] px-2.5 py-0.5 rounded-full">INR ₹</span>
+            </label>
+          </div>
+
+          <div id="checkout-error-msg" class="hidden text-xs font-bold text-[#ff8ab8] bg-[#4c0d28]/70 border border-[#ff5e9e]/50 rounded-xl p-3"></div>
+
+          <div class="border-t border-white/15 pt-3 space-y-1.5 text-sm">
+            <div class="flex justify-between text-[#e9d5ff]">
+              <span>Total Quantity:</span>
+              <strong id="cart-total-qty" class="text-white">0</strong>
+            </div>
+            <div class="flex justify-between text-[#e9d5ff]">
+              <span>Atelier Curated By:</span>
+              <strong class="text-[#ffe066]">Makhosi (Babushka)</strong>
+            </div>
+            <div class="flex justify-between items-baseline pt-2">
+              <span class="text-xs uppercase tracking-wider text-[#ffd166] font-extrabold">Total (INR ₹):</span>
+              <span id="cart-total-inr" class="font-runway text-3xl sm:text-4xl font-extrabold gold-lime-text">₹0</span>
+            </div>
+          </div>
+        </div>
+
+        <button onclick="completeCheckoutAndDispatchWhatsApp()" class="w-full py-4 px-5 rounded-2xl vivid-btn font-extrabold text-sm flex items-center justify-center gap-2">
+          <span>Complete Checkout & Send to Makhosi (+91 95574 75667)</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="cart-reviews-section" class="glass-vivid rounded-3xl p-5 sm:p-8 space-y-5"></div>
+  </section>
+
+  <!-- ==================== QUICK VIEW PRODUCT MODAL ==================== -->
+  <div id="product-quickview-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="vivid-card rounded-3xl max-w-lg w-full p-6 space-y-4 border-2 border-[#ff5e9e] shadow-2xl relative">
+      <button onclick="closeProductQuickView()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-white/15 text-white font-extrabold text-xs">✕</button>
+      <div id="quickview-body" class="space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- ==================== WISHLIST MODAL ==================== -->
+  <div id="wishlist-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="vivid-card rounded-3xl max-w-lg w-full p-6 space-y-4 border-2 border-[#ffde59] shadow-2xl relative">
+      <button onclick="closeWishlistModal()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-white/15 text-white font-extrabold text-xs">✕</button>
+      <h3 class="font-runway text-3xl font-extrabold text-white">Saved Wishlist</h3>
+      <div id="wishlist-items-container" class="space-y-2.5 max-h-80 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ORDER HISTORY MODAL ==================== -->
+  <div id="orders-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="vivid-card rounded-3xl max-w-2xl w-full p-6 space-y-4 border-2 border-[#00e5ff] shadow-2xl relative">
+      <button onclick="closeOrdersModal()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-white/15 text-white font-extrabold text-xs">✕</button>
+      <div class="flex items-center justify-between pr-8">
+        <h3 class="font-runway text-3xl font-extrabold text-white">Placed Orders (INR ₹)</h3>
+        <button onclick="clearOrderHistory()" class="text-xs font-bold text-[#ff8ab8] hover:underline">Clear History</button>
+      </div>
+      <div id="orders-history-container" class="space-y-3 max-h-96 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- ==================== BABUSHKA AI STYLIST WIDGET ==================== -->
+  <div id="babushka-ai-widget" class="fixed bottom-20 md:bottom-6 right-4 z-50">
+    <div id="babushka-chat-window" class="hidden w-[calc(100vw-2rem)] sm:w-[430px] vivid-card rounded-3xl border-2 border-[#ff5e9e] shadow-2xl overflow-hidden mb-3">
+      <div class="bg-gradient-to-r from-[#ff2a85] via-[#ff8a00] to-[#7c3aed] text-white px-4 py-3 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-full bg-[#170824] border-2 border-[#ffe066] flex items-center justify-center shadow overflow-hidden">
+            <svg viewBox="0 0 80 80" class="w-9 h-9 babushka-body-groove">
+              <path d="M22 28 Q40 8 58 28 L62 42 Q40 34 18 42 Z" fill="#ffe066"/>
+              <circle cx="40" cy="28" r="11" fill="#ffedd5"/>
+              <circle cx="36" cy="27" r="1.8" fill="#170824"/>
+              <circle cx="44" cy="27" r="1.8" fill="#170824"/>
+              <path d="M36 32 Q40 36 44 32" stroke="#e11d48" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <rect x="27" y="40" width="26" height="22" rx="10" fill="#00e5ff"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-runway font-extrabold text-sm tracking-wide">Babushka AI</span>
+              <span class="w-2 h-2 rounded-full bg-[#ffe066] animate-ping"></span>
+            </div>
+            <span class="text-[10px] text-white/95 block">Makhosi’s Fashion Genius • Star Styling • Dehradun & India</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <select id="babushka-mode-select" onchange="setBabushkaMode(this.value)" class="bg-[#170824] text-[#ffe066] border border-[#ffe066]/45 text-[10px] font-extrabold rounded-full px-2.5 py-1 focus:outline-none">
+            <option value="stylist">Editorial Stylist</option>
+            <option value="stars">Star & Red Carpet</option>
+            <option value="seasons">All Seasons & Weather</option>
+            <option value="shopping">₹ Shop & Fit Guide</option>
+          </select>
+          <button onclick="toggleBabushkaChat(false)" class="text-white/90 hover:text-white text-sm font-bold px-1.5 py-1">✕</button>
+        </div>
+      </div>
+
+      <div id="babushka-messages" class="p-3.5 space-y-2.5 max-h-80 overflow-y-auto bg-[#140720]/95 text-xs"></div>
+
+      <div class="px-3 py-2 bg-[#230c36] border-t border-white/15 flex gap-1.5 overflow-x-auto no-scrollbar text-[10px] font-bold">
+        <button onclick="askBabushkaQuick('How do stars like A$AP Rocky, Zendaya, Rihanna & Ranveer style galas, fashion weeks & streetwear?')" class="bg-[#341350] border border-[#ff5e9e]/50 text-[#ffe066] px-2.5 py-1 rounded-full whitespace-nowrap">Star Styling</button>
+        <button onclick="askBabushkaQuick('Style me for winter in Dehradun & Mussoorie with coats and knits')" class="bg-[#341350] border border-[#00e5ff]/50 text-[#00f5d4] px-2.5 py-1 rounded-full whitespace-nowrap">Winter & Coats</button>
+        <button onclick="askBabushkaQuick('Give me summer, spring, formal, casual & party outfit formulas')" class="bg-[#341350] border border-[#ffde59]/50 text-white px-2.5 py-1 rounded-full whitespace-nowrap">All Occasions</button>
+        <button onclick="askBabushkaQuick('How do I order in Dehradun or India in ₹ with Makhosi on WhatsApp?')" class="bg-[#341350] border border-white/30 text-white px-2.5 py-1 rounded-full whitespace-nowrap">₹ Order & IG</button>
+      </div>
+
+      <form onsubmit="submitBabushkaForm(event)" class="p-2.5 bg-[#190928] border-t border-white/15 flex items-center gap-2">
+        <input id="babushka-input" type="text" placeholder="Ask Babushka AI about star outfits, winter coats, summer, party, ₹ prices..." class="flex-1 bg-[#2c1044] border border-[#ff70a6]/45 rounded-full px-3.5 py-2 text-xs text-white placeholder-[#e9d5ff] focus:outline-none focus:border-[#ffde59]">
+        <button type="submit" class="vivid-btn text-xs font-extrabold px-3.5 py-2 rounded-full">Ask</button>
+      </form>
+    </div>
+
+    <div class="flex justify-end">
+      <button onclick="toggleBabushkaChat()" title="Ask Babushka AI — High-Fashion & Star Stylist" class="babushka-roaming-btn group flex items-center gap-2.5 bg-gradient-to-r from-[#28103d] via-[#3f145c] to-[#28103d] border-2 border-[#ffde59] rounded-full pl-2 pr-4 py-1.5 shadow-2xl cursor-pointer">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-b from-[#ff2a85] via-[#ff8a00] to-[#7c3aed] flex items-center justify-center shadow-inner overflow-visible">
+          <svg viewBox="0 0 80 84" class="w-12 h-12 overflow-visible">
+            <g class="babushka-body-groove">
+              <path d="M20 26 Q40 4 60 26 L65 40 Q40 32 15 40 Z" fill="#ffe066" stroke="#ffffff" stroke-width="1.5"/>
+              <circle cx="40" cy="6" r="3" fill="#00e5ff"/>
+              <circle cx="40" cy="27" r="12.5" fill="#ffedd5" stroke="#ff2a85" stroke-width="1.8"/>
+              <circle cx="35.5" cy="25.5" r="2" fill="#170824"/>
+              <circle cx="44.5" cy="25.5" r="2" fill="#170824"/>
+              <circle cx="32" cy="29" r="1.8" fill="#ff5e9e"/>
+              <circle cx="48" cy="29" r="1.8" fill="#ff5e9e"/>
+              <path d="M35.5 32 Q40 36.5 44.5 32" stroke="#e11d48" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              <line x1="26" y1="46" x2="11" y2="35" stroke="#00e5ff" stroke-width="4.5" stroke-linecap="round" class="babushka-arm-l"/>
+              <line x1="54" y1="46" x2="69" y2="35" stroke="#ff5e9e" stroke-width="4.5" stroke-linecap="round" class="babushka-arm-r"/>
+              <rect x="27" y="42" width="26" height="22" rx="10" fill="#ff2a85" stroke="#ffe066" stroke-width="2"/>
+              <text x="40" y="57" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">B</text>
+              <rect x="29" y="64" width="8" height="10" rx="4" fill="#ffe066" class="babushka-foot-l"/>
+              <rect x="43" y="64" width="8" height="10" rx="4" fill="#00e5ff" class="babushka-foot-r"/>
+            </g>
+          </svg>
+        </div>
+        <div class="text-left leading-tight">
+          <span class="inline-flex items-center gap-1 text-[10px] font-extrabold uppercase tracking-wider text-[#ffe066]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#00e5ff] animate-ping"></span>
+            AI Fashion Genius
+          </span>
+          <span class="block text-sm font-extrabold text-white">Babushka AI</span>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/15 bg-[#11061b]/94 backdrop-blur-xl py-8 px-4 relative z-10 mt-10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <span class="font-runway text-2xl font-extrabold vivid-gradient-text tracking-wider">BABUSHKA BY MAKHOSI</span>
+        <p class="text-xs text-[#e9d5ff] mt-1">Dehradun, Uttarakhand, India • Men & Women All-Season & Runway Fashion in INR (₹) • WhatsApp: +91 95574 75667</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-2.5">
+        <a href="https://www.instagram.com/babushka_boi2.0?gwpx=NTZ2ZDhtamx6eWhv" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-[#28103d] hover:bg-[#3a1759] border border-[#ff5e9e]/55 text-xs font-bold text-[#ffe066] transition">📸 @babushka_boi2.0</a>
+        <a href="tel:+919557475667" class="px-4 py-2 rounded-full bg-[#28103d] hover:bg-[#3a1759] border border-[#00e5ff]/55 text-xs font-bold text-white transition">📞 +91 95574 75667</a>
+        <button onclick="redirectToPage('cart')" class="px-4 py-2 rounded-full vivid-btn text-xs font-extrabold transition">🛍️ Bag (<span class="cart-count-badge">0</span>)</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#140720]/95 backdrop-blur-xl border-t border-white/15 px-3 py-2 grid grid-cols-3 gap-2">
+    <button onclick="redirectToPage('home')" class="bg-[#28103d] border border-[#ff70a6]/45 text-white font-bold text-xs py-2.5 rounded-xl flex items-center justify-center gap-1">
+      <span>✦</span> Home
+    </button>
+    <button onclick="redirectToPage('stylist-lookbook')" class="cyan-btn font-extrabold text-xs py-2.5 rounded-xl flex items-center justify-center gap-1">
+      <span>👑</span> Star Style
+    </button>
+    <button onclick="redirectToPage('cart')" class="vivid-btn font-extrabold text-xs py-2.5 rounded-xl flex items-center justify-center gap-1">
+      <span>🛍️</span> Bag (<span class="cart-count-badge">0</span>)
+    </button>
+  </div>
+
+  <script>
+    (function startVividRunwayWallpaper() {
+      const canvas = document.getElementById('vivid-wallpaper-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width = 0, height = 0, dpr = 1;
+      let pointerX = 0.5, pointerY = 0.5;
+      let smoothX = 0.5, smoothY = 0.5;
+
+      const ribbons = [
+        { baseY: 0.20, amp: 98, freq: 0.0029, speed: 0.0019, phase: 0.0, fill: 'rgba(255, 42, 133, 0.24)', stroke: 'rgba(255, 222, 89, 0.90)', lw: 2.8 },
+        { baseY: 0.48, amp: 116, freq: 0.0023, speed: -0.0015, phase: 1.8, fill: 'rgba(0, 229, 255, 0.22)', stroke: 'rgba(0, 245, 212, 0.90)', lw: 2.8 },
+        { baseY: 0.74, amp: 102, freq: 0.0032, speed: 0.0017, phase: 3.5, fill: 'rgba(255, 138, 0, 0.24)', stroke: 'rgba(255, 94, 158, 0.92)', lw: 3.0 }
+      ];
+
+      const orbs = Array.from({ length: 24 }, (_, i) => ({
+        xRatio: (i * 0.17 + 0.04) % 1,
+        yRatio: (i * 0.29 + 0.08) % 1,
+        radius: 42 + (i % 5) * 32,
+        vx: ((i % 2 === 0 ? 1 : -1) * (0.00024 + (i % 4) * 0.00008)),
+        vy: ((i % 3 === 0 ? -1 : 1) * (0.00018 + (i % 3) * 0.00006)),
+        pulsePhase: i * 0.74,
+        paletteIdx: i % 3
+      }));
+
+      function resizeCanvas() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      window.addEventListener('resize', resizeCanvas, { passive: true });
+      window.addEventListener('pointermove', (e) => {
+        if (width > 0 && height > 0) {
+          pointerX = e.clientX / width;
+          pointerY = e.clientY / height;
+        }
+      }, { passive: true });
+
+      resizeCanvas();
+
+      function drawFrame(now) {
+        smoothX += (pointerX - smoothX) * 0.06;
+        smoothY += (pointerY - smoothY) * 0.06;
+        const parallaxX = (smoothX - 0.5) * 62;
+        const parallaxY = (smoothY - 0.5) * 46;
+
+        const shiftX = width * (0.5 + Math.cos(now * 0.00065) * 0.3 + (smoothX - 0.5) * 0.2);
+        const shiftY = height * (0.48 + Math.sin(now * 0.00055) * 0.25 + (smoothY - 0.5) * 0.2);
+        const bgGrad = ctx.createRadialGradient(shiftX, shiftY, Math.min(width, height) * 0.04, width * 0.5, height * 0.5, Math.max(width, height) * 0.95);
+        bgGrad.addColorStop(0, '#361054');
+        bgGrad.addColorStop(0.36, '#1f0936');
+        bgGrad.addColorStop(0.72, '#130622');
+        bgGrad.addColorStop(1, '#0b0314');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, width, height);
+
+        for (const o of orbs) {
+          o.xRatio += o.vx;
+          o.yRatio += o.vy;
+          if (o.xRatio < -0.15) o.xRatio = 1.15;
+          if (o.xRatio > 1.15) o.xRatio = -0.15;
+          if (o.yRatio < -0.15) o.yRatio = 1.15;
+          if (o.yRatio > 1.15) o.yRatio = -0.15;
+
+          const pulse = 1 + Math.sin(now * 0.0026 + o.pulsePhase) * 0.2;
+          const cx = o.xRatio * width + parallaxX * 0.8;
+          const cy = o.yRatio * height + parallaxY * 0.8;
+          const r = o.radius * pulse;
+
+          const orbGrad = ctx.createRadialGradient(cx - r * 0.2, cy - r * 0.2, r * 0.05, cx, cy, r);
+          if (o.paletteIdx === 0) {
+            orbGrad.addColorStop(0, 'rgba(255, 222, 89, 0.45)');
+            orbGrad.addColorStop(0.55, 'rgba(255, 42, 133, 0.24)');
+            orbGrad.addColorStop(1, 'rgba(255, 42, 133, 0)');
+          } else if (o.paletteIdx === 1) {
+            orbGrad.addColorStop(0, 'rgba(0, 245, 212, 0.42)');
+            orbGrad.addColorStop(0.55, 'rgba(168, 85, 247, 0.22)');
+            orbGrad.addColorStop(1, 'rgba(168, 85, 247, 0)');
+          } else {
+            orbGrad.addColorStop(0, 'rgba(255, 138, 0, 0.42)');
+            orbGrad.addColorStop(0.55, 'rgba(255, 94, 158, 0.20)');
+            orbGrad.addColorStop(1, 'rgba(255, 94, 158, 0)');
+          }
+          ctx.fillStyle = orbGrad;
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        const step = Math.max(16, Math.floor(width / 60));
+        for (const rib of ribbons) {
+          ctx.beginPath();
+          for (let x = -step; x <= width + step; x += step) {
+            const wave1 = Math.sin(x * rib.freq + now * rib.speed + rib.phase) * rib.amp;
+            const wave2 = Math.cos(x * (rib.freq * 1.7) - now * (rib.speed * 0.8) + rib.phase) * (rib.amp * 0.4);
+            const y = height * rib.baseY + wave1 + wave2 + parallaxY * 0.65;
+            const px = x + parallaxX * 0.4;
+            if (x === -step) ctx.moveTo(px, y);
+            else ctx.lineTo(px, y);
+          }
+          ctx.strokeStyle = rib.stroke;
+          ctx.lineWidth = rib.lw;
+          ctx.stroke();
+
+          ctx.lineTo(width + step + parallaxX * 0.4, height + 80);
+          ctx.lineTo(-step + parallaxX * 0.4, height + 80);
+          ctx.closePath();
+          ctx.fillStyle = rib.fill;
+          ctx.fill();
+        }
+
+        requestAnimationFrame(drawFrame);
+      }
+
+      requestAnimationFrame(drawFrame);
+    })();
+
+    const MAKHOSI_WHATSAPP_NUMBER = '919557475667';
+    const MAKHOSI_DISPLAY_PHONE = '+91 95574 75667';
+    const MAKHOSI_INSTAGRAM_URL = 'https://www.instagram.com/babushka_boi2.0?gwpx=NTZ2ZDhtamx6eWhv';
+    const CART_STORAGE_KEY = 'babushka_makhosi_dehradun_cart_inr_v1';
+    const ORDERS_STORAGE_KEY = 'babushka_makhosi_dehradun_orders_inr_v1';
+    const WISHLIST_STORAGE_KEY = 'babushka_makhosi_dehradun_wishlist_v1';
+
+    function showToast(msg) {
+      const el = document.getElementById('toast-banner');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__babushkaToastTimer);
+      window.__babushkaToastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    const HERO_SLIDES = [
+      {
+        badge: '✦ Makhosi (@babushka_boi2.0) • Dehradun Runway Edit',
+        title: 'BOLD <span class="vivid-gradient-text italic">ALL-SEASON</span> FASHION FOR MEN & WOMEN.',
+        desc: 'From statement winter coats, motif knits & layered streetwear to breezy summer fits, sharp formals, electric party looks, and fashion-show pieces—priced in Indian Rupees (₹) and styled by Babushka AI.',
+        ctaText: 'Shop Winter Coats & Knits →',
+        ctaPage: 'winter-coats'
+      },
+      {
+        badge: '⚡ Star Styling • Red Carpet, Reels & Runway',
+        title: 'DRESS LIKE <span class="vivid-gradient-text italic">RUNWAY ICONS</span> IN EVERY SEASON.',
+        desc: 'Explore celebrity-inspired outfit formulas for galas, concerts, nights out, mountain winters in Dehradun & Mussoorie, and bright summer days.',
+        ctaText: 'Open Star Style & AI Lab →',
+        ctaPage: 'stylist-lookbook'
+      },
+      {
+        badge: '🔥 Vivid Colour Maximalism • Men & Women',
+        title: 'HOT MAGENTA, <span class="vivid-gradient-text italic">ELECTRIC CYAN</span> & SOLAR GOLD.',
+        desc: 'High-impact silhouettes, tailored trousers, cropped jackets, party metallics, and effortless daily pieces shipped from Dehradun across India.',
+        ctaText: 'Shop Party & Nightlife →',
+        ctaPage: 'party-club'
+      }
+    ];
+
+    let currentHeroIdx = 0;
+    function setHeroSlide(idx) {
+      currentHeroIdx = idx % HERO_SLIDES.length;
+      const s = HERO_SLIDES[currentHeroIdx];
+      document.getElementById('hero-slide-badge').textContent = s.badge;
+      document.getElementById('hero-slide-title').innerHTML = s.title;
+      document.getElementById('hero-slide-desc').textContent = s.desc;
+      const btn = document.getElementById('hero-slide-cta');
+      btn.textContent = s.ctaText;
+      btn.onclick = () => redirectToPage(s.ctaPage);
+      document.querySelectorAll('.hero-dot').forEach((dot, i) => {
+        dot.className = `hero-dot h-2.5 rounded-full transition-all ${i === currentHeroIdx ? 'w-8 bg-[#ff5e9e]' : 'w-2.5 bg-white/35'}`;
+      });
+    }
+    setInterval(() => setHeroSlide(currentHeroIdx + 1), 6500);
+
+    (function startFlashTimer() {
+      let secondsLeft = 4 * 3600 + 55 * 60 + 40;
+      setInterval(() => {
+        secondsLeft = secondsLeft > 0 ? secondsLeft - 1 : 4 * 3600;
+        const h = String(Math.floor(secondsLeft / 3600)).padStart(2, '0');
+        const m = String(Math.floor((secondsLeft % 3600) / 60)).padStart(2, '0');
+        const s = String(secondsLeft % 60).padStart(2, '0');
+        const el = document.getElementById('flash-countdown');
+        if (el) el.textContent = `${h}:${m}:${s}`;
+      }, 1000);
+    })();
+
+    const STAR_LOOKBOOK_DATA = {
+      'Met Gala & Red Carpet': [
+        {
+          star: 'Zendaya & Timothée Chalamet Energy',
+          occasion: 'High-Drama Red Carpet & Avant-Garde Gala',
+          formula: 'Sculpted structured jacket or cape-coat + crisp high-contrast shirt/bodysuit + wide fluid trousers + metallic/jewel statement hardware.',
+          colorCombo: 'Electric Magenta + Obsidian + Liquid Gold',
+          linkPage: 'fashion-shows',
+          linkIdx: 1,
+          priceLabel: '₹3,899'
+        },
+        {
+          star: 'Ranveer Singh & A$AP Rocky Energy',
+          occasion: 'Bold Editorial Premiere & Fashion Week Front Row',
+          formula: 'Rich jacquard or patterned knit over a crisp collared shirt, layered with a long dramatic coat and chunky statement boots.',
+          colorCombo: 'Solar Gold + Espresso + Neon Cyan',
+          linkPage: 'winter-coats',
+          linkIdx: 1,
+          priceLabel: '₹1,799'
+        },
+        {
+          star: 'Rihanna & Bad Bunny Energy',
+          occasion: 'High-Fashion Afterparty & VIP Arrival',
+          formula: 'Oversized outer layer or cropped statement top paired with wide-leg relaxed denim/trousers, tinted eyewear, and bold rings.',
+          colorCombo: 'Hot Pink + Electric Lime + Midnight Violet',
+          linkPage: 'party-club',
+          linkIdx: 0,
+          priceLabel: '₹2,199'
+        }
+      ],
+      'Winter & Mountain Chill': [
+        {
+          star: 'Makhosi (@babushka_boi2.0) Dehradun Edit',
+          occasion: 'Dehradun & Mussoorie Winter Coat & Knit Layering',
+          formula: 'Long structured black overcoat layered over a collared polo/shirt and warm knit sweater with tailored dark trousers & derby shoes.',
+          colorCombo: 'Pitch Black + Warm Cream + Rust Accent',
+          linkPage: 'winter-coats',
+          linkIdx: 0,
+          priceLabel: '₹2,899'
+        },
+        {
+          star: 'Kendall Jenner & Hailey Bieber Energy',
+          occasion: 'Winter Espresso & Cream Street Layering',
+          formula: 'Cropped outerwear jacket layered over a vibrant knit sweater, paired with flowing wide-leg cream trousers and structured cap.',
+          colorCombo: 'Sage/Olive + Marigold Gold + Cream',
+          linkPage: 'winter-coats',
+          linkIdx: 2,
+          priceLabel: '₹2,299'
+        },
+        {
+          star: 'Diljit Dosanjh & Travis Scott Energy',
+          occasion: 'Winter Concert & Night Chill',
+          formula: 'Plush patterned shearling/fleece jacket paired with relaxed straight/wide trousers and layered chains.',
+          colorCombo: 'Cream Sherpa + Charcoal + Crimson',
+          linkPage: 'winter-coats',
+          linkIdx: 3,
+          priceLabel: '₹2,699'
+        }
+      ],
+      'Summer, Spring & Resort': [
+        {
+          star: 'Alia Bhatt & Deepika Padukone Energy',
+          occasion: 'Sunny Spring / Summer Brunch & Resort Escape',
+          formula: 'Breathable linen or poplin co-ord / relaxed shirt + wide-leg trousers in vivid citrus, turquoise, or crisp ivory.',
+          colorCombo: 'Turquoise + Tangerine + Ivory',
+          linkPage: 'summer-resort',
+          linkIdx: 0,
+          priceLabel: '₹1,399'
+        },
+        {
+          star: 'Shawn Mendes & Harry Styles Energy',
+          occasion: 'Spring Garden & Day-to-Night Street Look',
+          formula: 'Open-collar contrast-stitch shirt or cropped jacket over a fitted tank with relaxed pleated trousers.',
+          colorCombo: 'Cobalt + Coral + Warm Sand',
+          linkPage: 'spring-street',
+          linkIdx: 0,
+          priceLabel: '₹1,299'
+        },
+        {
+          star: 'Priyanka Chopra & Kiara Advani Energy',
+          occasion: 'Sunset Poolside & Summer Cocktail',
+          formula: 'Vibrant satin/linen wrap or cut-out resort set paired with bold statement sunglasses and strappy sandals.',
+          colorCombo: 'Fuchsia + Mango Gold + Aqua',
+          linkPage: 'summer-resort',
+          linkIdx: 1,
+          priceLabel: '₹1,599'
+        }
+      ],
+      'Formal, Casual & Party': [
+        {
+          star: 'Executive Runway Tailoring',
+          occasion: 'Power Meetings, Launches & Formal Dinners',
+          formula: 'Sharp double-breasted or single-breasted blazer with a jewel-tone inner top and tailored straight trousers.',
+          colorCombo: 'Royal Indigo + Champagne + Emerald',
+          linkPage: 'formal-tailoring',
+          linkIdx: 0,
+          priceLabel: '₹2,999'
+        },
+        {
+          star: 'Off-Duty Reel & Café Casual',
+          occasion: 'Everyday Errands, Coffee & Weekend Hangouts',
+          formula: 'Contrast-stitch overshirt or graphic tee with wide-leg casual trousers and clean sneakers/loafers.',
+          colorCombo: 'Charcoal + Vivid Rose + Cream',
+          linkPage: 'casual-everyday',
+          linkIdx: 0,
+          priceLabel: '₹1,199'
+        },
+        {
+          star: 'Club, Birthday & Nightlife Glam',
+          occasion: 'Late-Night Parties, DJ Nights & Celebrations',
+          formula: 'Shimmer/metallic/mesh statement piece or cropped jacket with high-impact trousers/skirt and bold accessories.',
+          colorCombo: 'Electric Violet + Hot Magenta + Cyber Cyan',
+          linkPage: 'party-club',
+          linkIdx: 1,
+          priceLabel: '₹1,699'
+        }
+      ]
+    };
+
+    let activeStarTab = Object.keys(STAR_LOOKBOOK_DATA)[0];
+    let builderGender = 'Men';
+
+    function renderStarLookbook() {
+      const tabsEl = document.getElementById('star-occasion-tabs');
+      const cardsEl = document.getElementById('star-lookbook-cards');
+      const homeGrid = document.getElementById('home-star-examples-grid');
+
+      if (tabsEl) {
+        tabsEl.innerHTML = Object.keys(STAR_LOOKBOOK_DATA).map(tab => `
+          <button onclick="selectStarTab('${tab.replace(/'/g, "\\'")}')" class="px-4 py-2 rounded-full text-xs font-extrabold transition ${
+            tab === activeStarTab ? 'vivid-btn text-white' : 'bg-[#28103d] border border-white/20 text-[#e9d5ff] hover:bg-[#3a1759]'
+          }">${tab}</button>
+        `).join('');
+      }
+
+      const list = STAR_LOOKBOOK_DATA[activeStarTab] || [];
+      if (cardsEl) {
+        cardsEl.innerHTML = list.map(item => `
+          <div class="vivid-card rounded-2xl p-5 flex flex-col justify-between space-y-4 border border-white/15">
+            <div class="space-y-2">
+              <span class="text-[10px] uppercase tracking-wider bg-[#ff2a85]/25 border border-[#ff70a6]/50 text-[#ffe066] px-2.5 py-0.5 rounded-full font-extrabold">${item.occasion}</span>
+              <h4 class="font-runway text-xl font-extrabold text-white mt-1">${item.star}</h4>
+              <p class="text-xs text-[#f5ebff] leading-relaxed">${item.formula}</p>
+              <p class="text-[11px] font-extrabold text-[#00f5d4]">Palette: ${item.colorCombo}</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-white/10">
+              <span class="font-runway text-xl font-extrabold gold-lime-text">${item.priceLabel}</span>
+              <div class="flex gap-2">
+                <button onclick="openProductQuickView('${item.linkPage}', ${item.linkIdx})" class="bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Quick View</button>
+                <button onclick="redirectToPage('${item.linkPage}')" class="vivid-btn text-[11px] font-extrabold px-3 py-1.5 rounded-lg">Shop Edit →</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      if (homeGrid) {
+        const previewCards = [
+          STAR_LOOKBOOK_DATA['Met Gala & Red Carpet'][0],
+          STAR_LOOKBOOK_DATA['Winter & Mountain Chill'][0],
+          STAR_LOOKBOOK_DATA['Summer, Spring & Resort'][0],
+          STAR_LOOKBOOK_DATA['Formal, Casual & Party'][2]
+        ];
+        homeGrid.innerHTML = previewCards.map(item => `
+          <div class="vivid-card rounded-2xl p-4 flex flex-col justify-between space-y-3">
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#ffde59]">${item.occasion}</span>
+              <h4 class="font-runway text-lg font-extrabold text-white mt-0.5">${item.star}</h4>
+              <p class="text-xs text-[#e9d5ff] mt-1 leading-relaxed">${item.formula}</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-white/10">
+              <span class="text-[11px] font-extrabold text-[#00f5d4]">${item.priceLabel}</span>
+              <button onclick="redirectToPage('stylist-lookbook')" class="text-[11px] font-extrabold text-[#ff5e9e] hover:underline">See Formula →</button>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function selectStarTab(tab) {
+      activeStarTab = tab;
+      renderStarLookbook();
+    }
+
+    function setBuilderGender(g) {
+      builderGender = g;
+      ['Men', 'Women', 'Unisex / Couple'].forEach(key => {
+        const btn = document.getElementById(`gender-btn-${key}`);
+        if (btn) {
+          btn.className = key === g
+            ? 'py-2 rounded-xl text-xs font-extrabold vivid-btn'
+            : 'py-2 rounded-xl text-xs font-extrabold bg-[#28103d] border border-white/20 text-white';
+        }
+      });
+      updateOutfitBuilder();
+    }
+
+    function updateOutfitBuilder() {
+      const box = document.getElementById('outfit-builder-result');
+      if (!box) return;
+      const occ = document.getElementById('builder-occasion')?.value || 'Red Carpet & Fashion Show';
+      const vibe = document.getElementById('builder-vibe')?.value || 'Electric Neon & Jewel Maximalism';
+
+      const estPrice = occ.includes('Red Carpet') || occ.includes('Winter') ? 3299 : (occ.includes('Executive') ? 2799 : 1999);
+      box.innerHTML = `
+        <div class="flex items-center justify-between">
+          <span class="text-[10px] uppercase tracking-wider bg-[#00e5ff]/20 text-[#00f5d4] px-2.5 py-0.5 rounded-full font-extrabold">Babushka AI Custom Blueprint</span>
+          <span class="font-runway text-xl font-extrabold gold-lime-text">Est. ₹${estPrice.toLocaleString('en-IN')}</span>
+        </div>
+        <h4 class="font-runway text-xl font-extrabold text-white">${builderGender} • ${occ}</h4>
+        <p class="text-xs text-[#ffe066] font-bold">Color & Vibe Direction: ${vibe}</p>
+        <ul class="text-xs text-[#f5ebff] space-y-1.5 list-disc pl-4 leading-relaxed">
+          <li><strong>Hero Silhouette:</strong> Statement outer layer or architectural top in bold seasonal texture.</li>
+          <li><strong>Balance & Proportions:</strong> Pair relaxed wide-leg movement with a defined waist or sharp shoulder line.</li>
+          <li><strong>Finishing Touch:</strong> Contrast eyewear, bold ring/ear cuff stack, and footwear matched to terrain & lighting.</li>
+        </ul>
+        <div class="pt-2 flex flex-wrap gap-2">
+          <button onclick="askBabushkaQuick('Give me 3 celebrity examples and exact styling tips for ${occ} (${builderGender}) in ${vibe}')" class="vivid-btn text-xs font-extrabold px-4 py-2 rounded-xl">
+            Ask Babushka AI for Full Breakdown
+          </button>
+          <button onclick="addItemToCartAndRedirect('Babushka AI Styling Lab', '${builderGender} — ${occ}', '${vibe}', ${estPrice})" class="cyan-btn text-xs font-extrabold px-4 py-2 rounded-xl">
+            Add Styled Look (₹${estPrice.toLocaleString('en-IN')})
+          </button>
+        </div>
+      `;
+    }
+
+    const PAGE_REVIEWS = {
+      'home': {
+        totalText: '14,820,400+ Fashion & Reel Interactions',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 92 },
+          { label: '4 ★', pct: 6 },
+          { label: '3 ★', pct: 1 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Rohan S. • Rajpur Road, Dehradun', tag: 'Verified ₹ Order', quote: 'Makhosi’s trench and knit layering look straight off a fashion week reel. Ordering in Rupees on WhatsApp was super smooth.' },
+          { name: 'Ananya K. • Clement Town, Dehradun', tag: 'Star Style Fan', quote: 'Babushka AI gave me star styling ideas for a winter party and matched colours that actually pop on camera.' },
+          { name: 'Kabir M. • Delhi NCR', tag: 'Pan-India Dispatch', quote: 'Wild vibrant colours, sharp tailoring, and fast shipping from Dehradun.' }
+        ]
+      },
+      'winter-coats': {
+        totalText: '3,940,120+ Winter & Coat Reviews',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 93 },
+          { label: '4 ★', pct: 5 },
+          { label: '3 ★', pct: 1 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Aarav T. • Dehradun', tag: 'Trench Coat • ₹2,899', quote: 'Throwing on a structured coat changes the whole silhouette instantly—great for chilly Dehradun & Mussoorie evenings.' },
+          { name: 'Meera P. • Rishikesh', tag: 'Motif Knit • ₹1,799', quote: 'The motif sweater over a crisp collar looks super editorial and warm.' },
+          { name: 'Devansh G. • Chandigarh', tag: 'Shearpa Jacket', quote: 'Soft, bold, and turns heads at winter night hangouts.' }
+        ]
+      },
+      'summer-resort': {
+        totalText: '2,280,500+ Summer & Resort Reviews',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 91 },
+          { label: '4 ★', pct: 6 },
+          { label: '3 ★', pct: 2 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Sana V. • Dehradun', tag: 'Resort Co-Ord', quote: 'Bright turquoise and tangerine pieces feel light and breathable all day.' },
+          { name: 'Vikram N. • Jaipur', tag: 'Linen Set', quote: 'Clean summer cuts that still feel bold and dressed-up.' },
+          { name: 'Tara D. • Goa', tag: 'Poolside Edit', quote: 'Vibrant colours that pop in sunlight.' }
+        ]
+      },
+      'spring-street': {
+        totalText: '1,910,300+ Spring Streetwear Reviews',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 90 },
+          { label: '4 ★', pct: 7 },
+          { label: '3 ★', pct: 2 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Arjun B. • Dehradun', tag: 'Street Overshirt', quote: 'Contrast stitching and relaxed drape hit that sweet spot between street and smart.' },
+          { name: 'Nisha R. • Mumbai', tag: 'Spring Bomber', quote: 'Easy layer for breezy mornings and evenings.' },
+          { name: 'Yash K. • Bengaluru', tag: 'Cargo & Tee', quote: 'Great movement and vivid accents.' }
+        ]
+      },
+      'formal-tailoring': {
+        totalText: '1,540,800+ Tailoring Reviews',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 92 },
+          { label: '4 ★', pct: 5 },
+          { label: '3 ★', pct: 2 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Siddharth M. • Dehradun', tag: 'Power Blazer', quote: 'Sharp shoulders with a jewel-tone twist that stands out in meetings.' },
+          { name: 'Pooja S. • Delhi', tag: 'Tailored Suit', quote: 'Structured drape that looks polished and modern.' },
+          { name: 'Nikhil J. • Gurugram', tag: 'Pleated Trousers', quote: 'Clean fall and comfortable all day.' }
+        ]
+      },
+      'casual-everyday': {
+        totalText: '1,760,400+ Everyday Fit Reviews',
+        avgRating: '4.8 ★',
+        breakdown: [
+          { label: '5 ★', pct: 90 },
+          { label: '4 ★', pct: 7 },
+          { label: '3 ★', pct: 2 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Aman L. • Dehradun', tag: 'Wide-Leg Fit', quote: 'Never overdressed, never underdressed—just right for daily wear and reels.' },
+          { name: 'Riya C. • Haridwar', tag: 'Lounge Set', quote: 'Soft fabrics with vibrant colour energy.' },
+          { name: 'Kunal P. • Dehradun', tag: 'Graphic Tee', quote: 'Bold print that holds its shape.' }
+        ]
+      },
+      'party-club': {
+        totalText: '1,420,900+ Party & Nightlife Reviews',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 92 },
+          { label: '4 ★', pct: 5 },
+          { label: '3 ★', pct: 2 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Zoya H. • Dehradun', tag: 'Neon Satin Fit', quote: 'Unapologetic night-out colour and shine under club lights.' },
+          { name: 'Raghav D. • Noida', tag: 'Metallic Jacket', quote: 'Instant main-character energy for parties.' },
+          { name: 'Simran K. • Chandigarh', tag: 'Party Edit', quote: 'Fun, bold, and super flattering.' }
+        ]
+      },
+      'fashion-shows': {
+        totalText: '1,180,250+ Runway & Editorial Reviews',
+        avgRating: '5.0 ★',
+        breakdown: [
+          { label: '5 ★', pct: 95 },
+          { label: '4 ★', pct: 4 },
+          { label: '3 ★', pct: 1 },
+          { label: '2–1 ★', pct: 0 }
+        ],
+        items: [
+          { name: 'Ishaan M. • Fashion Shoot', tag: 'Runway Look', quote: 'Avant-garde proportions and bold colour blocking made for cameras and stages.' },
+          { name: 'Aisha W. • Editorial', tag: 'Cape & Trouser', quote: 'Dramatic movement and high-fashion polish.' },
+          { name: 'Kabir S. • Dehradun', tag: 'Showstopper', quote: 'Babushka AI helped me style every layer from head to toe.' }
+        ]
+      },
+      'stylist-lookbook': {
+        totalText: '2,050,600+ Star Styling Sessions',
+        avgRating: '5.0 ★',
+        breakdown: [
+          { label: '5 ★', pct: 94 },
+          { label: '4 ★', pct: 4 },
+          { label: '3 ★', pct: 1 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Diya M. • Dehradun', tag: 'Celebrity Formula', quote: 'Breaking down star looks by occasion makes putting together wild colour outfits so easy.' },
+          { name: 'Arnav T. • Delhi NCR', tag: 'Babushka AI', quote: 'Smart fashion responses with real styling logic for every season.' },
+          { name: 'Suhani R. • Dehradun', tag: 'Event Prep', quote: 'Used the look builder before my event and got compliments all night.' }
+        ]
+      },
+      'cart': {
+        totalText: '14,820,400+ Completed Storefront Orders',
+        avgRating: '4.9 ★',
+        breakdown: [
+          { label: '5 ★', pct: 92 },
+          { label: '4 ★', pct: 5 },
+          { label: '3 ★', pct: 2 },
+          { label: '2–1 ★', pct: 1 }
+        ],
+        items: [
+          { name: 'Rohan S. • Dehradun', tag: 'WhatsApp Order', quote: 'Goes straight to Makhosi (+91 95574 75667) with clean ₹ totals.' },
+          { name: 'Ananya K. • Dehradun', tag: 'Fast Dispatch', quote: 'Easy address & size notes for Dehradun and across India.' },
+          { name: 'Kabir M. • India', tag: 'Verified', quote: 'Clear pricing in INR with zero confusion.' }
+        ]
+      }
+    };
+
+    function buildReviewsHtml(pageKey) {
+      const rev = PAGE_REVIEWS[pageKey] || PAGE_REVIEWS['home'];
+      return `
+        <div class="flex flex-wrap items-end justify-between gap-4 border-b border-white/15 pb-4">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-[#ff5e9e] font-extrabold">Community & Style Proof</span>
+            <h3 class="font-runway text-2xl sm:text-4xl font-extrabold text-white">Style Ratings & Reviews</h3>
+          </div>
+          <div class="vivid-card rounded-2xl px-4 py-2.5 flex items-center gap-3">
+            <span class="font-runway text-3xl sm:text-4xl font-extrabold gold-lime-text leading-none">${rev.avgRating}</span>
+            <div class="leading-tight">
+              <span class="text-xs font-extrabold text-white block">${rev.totalText}</span>
+              <span class="text-[10px] text-[#00f5d4] font-semibold">Dehradun • Pan-India • @babushka_boi2.0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-4 vivid-card rounded-2xl p-4 space-y-2">
+            ${rev.breakdown.map(b => `
+              <div class="flex items-center gap-2 text-xs font-bold">
+                <span class="w-11 text-[#ffe066]">${b.label}</span>
+                <div class="flex-1 h-2.5 bg-white/10 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-[#ff2a85] to-[#ffe066]" style="width:${b.pct}%"></div>
+                </div>
+                <span class="w-9 text-right text-[#e9d5ff]">${b.pct}%</span>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="md:col-span-8 grid sm:grid-cols-3 gap-3.5">
+            ${rev.items.map(it => `
+              <div class="vivid-card rounded-2xl p-4 flex flex-col justify-between space-y-2.5">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="text-xs font-extrabold text-[#ffe066]">★★★★★</span>
+                    <span class="text-[10px] font-extrabold uppercase bg-[#ff2a85]/25 text-[#ff8ab8] px-2 py-0.5 rounded-full">${it.tag}</span>
+                  </div>
+                  <p class="text-xs text-[#f5ebff] leading-relaxed">“${it.quote}”</p>
+                </div>
+                <span class="text-[11px] font-extrabold text-[#00f5d4] border-t border-white/10 pt-2">${it.name}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    const DEPARTMENT_PAGES = {
+      'winter-coats': {
+        pageId: 'page-winter-coats',
+        title: 'Winter Coats & Knits',
+        tagline: 'Statement Overcoats, Motif Sweaters, Shearling Jackets & Cold-Weather Layers',
+        overview: 'Built for crisp mountain winters in Dehradun & Mussoorie and bold cold-weather street styling for men & women.',
+        scaleTitle: 'Warmth & Fit Index',
+        scaleUnit: ' Fit',
+        minVal: 1,
+        maxVal: 5,
+        stepVal: 1,
+        defaultVal: 3,
+        scaleCaption: (v) => v <= 2 ? 'Tailored / Sleek Layering Fit' : (v === 3 ? 'Signature Relaxed Atelier Fit' : 'Oversized Runway / Heavy Chill Layer'),
+        optionsLabel: 'Vivid Palette',
+        options: ['Obsidian & Gold', 'Electric Magenta & Plum', 'Cyan & Cobalt Frost', 'Sunburst Amber & Cream'],
+        pricePerStep: 250,
+        products: [
+          { name: 'Obsidian Double-Breasted Trench Coat (Men & Women)', badge: 'Icon Coat', rating: '4.9 ★', sold: '260+ sold', explanation: 'Floor-grazing or mid-calf structured winter coat designed for effortless layering over shirts and knits.', basePrice: 2899, mrp: 4499 },
+          { name: 'Golden Motif Jacquard Knit Sweater', badge: 'Signature Knit', rating: '5.0 ★', sold: '310+ sold', explanation: 'Rich golden-ochre knit with bold contrast motifs—pairs cleanly with collared shirts and wide trousers.', basePrice: 1799, mrp: 2699 },
+          { name: 'Sage & Marigold Cropped Utility Jacket + Knit Set', badge: 'Layered Look', rating: '4.9 ★', sold: '195+ sold', explanation: 'Cropped outerwear layered over a bright knit sweater for crisp daytime style.', basePrice: 2299, mrp: 3399 },
+          { name: 'Plush Sherpa & Patterned Winter Fleece Jacket', badge: 'Cozy Bold', rating: '4.9 ★', sold: '220+ sold', explanation: 'High-texture sherpa fleece jacket with graphic contrast for winter evenings and hangouts.', basePrice: 2699, mrp: 3899 },
+          { name: 'Neon Magenta Belted Wool-Blend Overcoat', badge: 'Vivid Pop', rating: '4.8 ★', sold: '140+ sold', explanation: 'High-impact magenta winter coat that commands attention in cold weather.', basePrice: 3199, mrp: 4599 },
+          { name: 'Ribbed Turtleneck & Cardigan Twinset', badge: 'Versatile', rating: '4.8 ★', sold: '165+ sold', explanation: 'Soft winter knit duo for men & women in vivid seasonal tones.', basePrice: 1899, mrp: 2799 }
+        ]
+      },
+      'summer-resort': {
+        pageId: 'page-summer-resort',
+        title: 'Summer & Resort',
+        tagline: 'Breathable Linen, Vivid Co-Ords, Poolside Sets & Sun-Ready Silhouettes',
+        overview: 'Airy fabrics and wild tropical-bright colours for warm days, vacations, and summer events.',
+        scaleTitle: 'Breathability / Cut',
+        scaleUnit: ' Cut',
+        minVal: 1,
+        maxVal: 5,
+        stepVal: 1,
+        defaultVal: 3,
+        scaleCaption: (v) => v <= 2 ? 'Cropped & Sun-Kissed Fit' : (v === 3 ? 'Breezy Standard Resort Fit' : 'Flowy Wide-Breeze Silhouette'),
+        optionsLabel: 'Summer Shade',
+        options: ['Tropical Turquoise & Coral', 'Mango Gold & Lime', 'Electric Fuchsia & Ivory', 'Cobalt & Sunset Orange'],
+        pricePerStep: 180,
+        products: [
+          { name: 'Turquoise & Tangerine Breathable Linen Shirt + Trouser Set', badge: 'Resort Bestseller', rating: '4.9 ★', sold: '240+ sold', explanation: 'Lightweight summer co-ord with vivid colour contrast for effortless warm-weather elegance.', basePrice: 1399, mrp: 2199 },
+          { name: 'Fuchsia & Gold Sunset Wrap / Resort Ensemble', badge: 'Vivid Summer', rating: '4.9 ★', sold: '185+ sold', explanation: 'Bright resort silhouette crafted for daylight parties, travel, and summer evenings.', basePrice: 1599, mrp: 2499 },
+          { name: 'Cropped Poplin Halter & Wide-Leg Pant Set', badge: 'Sun Edit', rating: '4.8 ★', sold: '170+ sold', explanation: 'Crisp summer weave in bold high-saturation hues.', basePrice: 1499, mrp: 2299 },
+          { name: 'Open-Weave Vacation Shirt & Shorts Combo', badge: 'Getaway', rating: '4.8 ★', sold: '150+ sold', explanation: 'Relaxed summer duo built for heat and travel.', basePrice: 1299, mrp: 1999 },
+          { name: 'Neon Lime & Magenta Summer Maxi / Tunic Dress', badge: 'Statement', rating: '4.9 ★', sold: '130+ sold', explanation: 'Fluid movement and vivid colour blocking for summer celebrations.', basePrice: 1799, mrp: 2699 }
+        ]
+      },
+      'spring-street': {
+        pageId: 'page-spring-street',
+        title: 'Spring & Streetwear',
+        tagline: 'Contrast-Stitch Overshirts, Graphic Street Layers & Transitional Fits',
+        overview: 'Fresh transitional pieces for spring mornings, college/campus style, city walks, and Instagram reels.',
+        scaleTitle: 'Street Drape Level',
+        scaleUnit: ' Lv',
+        minVal: 1,
+        maxVal: 5,
+        stepVal: 1,
+        defaultVal: 3,
+        scaleCaption: (v) => v <= 2 ? 'Clean Fitted Street' : (v === 3 ? 'Balanced Reel & Street Fit' : 'Boxy / Baggy Runway Street'),
+        optionsLabel: 'Street Colorway',
+        options: ['Charcoal + Neon Rose Stitch', 'Electric Cyan + White', 'Violet + Acid Yellow', 'Crimson + Cream'],
+        pricePerStep: 180,
+        products: [
+          { name: 'Contrast-Stitch Utility Overshirt (Charcoal & Rose)', badge: 'Reel Favorite', rating: '4.9 ★', sold: '275+ sold', explanation: 'Sharp topstitching and relaxed drape—wear buttoned or open over a tank.', basePrice: 1299, mrp: 1999 },
+          { name: 'Spring Varsity & Color-Block Bomber Jacket', badge: 'Spring Drop', rating: '4.9 ★', sold: '190+ sold', explanation: 'Lightweight jacket with bold colour panels for transitional weather.', basePrice: 1899, mrp: 2799 },
+          { name: 'Wide-Leg Pleated Street Trousers', badge: 'Silhouette Key', rating: '4.8 ★', sold: '215+ sold', explanation: 'Generous leg drape that pairs with cropped tops, hoodies, or blazers.', basePrice: 1599, mrp: 2399 },
+          { name: 'Graphic Street Hoodie & Joggers Set', badge: 'All-Day Street', rating: '4.8 ★', sold: '160+ sold', explanation: 'Bold graphic print and soft fleece for spring nights and travel.', basePrice: 1999, mrp: 2999 }
+        ]
+      },
+      'formal-tailoring': {
+        pageId: 'page-formal-tailoring',
+        title: 'Formal Tailoring',
+        tagline: 'Statement Blazers, Sharp Trousers, Evening Suits & Modern Power Dressing',
+        overview: 'Tailored silhouettes elevated with vibrant jewel & metallic accents for events, pitches, and formal evenings.',
+        scaleTitle: 'Tailor Fit Score',
+        scaleUnit: ' Fit',
+        minVal: 1,
+        maxVal: 5,
+        stepVal: 1,
+        defaultVal: 3,
+        scaleCaption: (v) => v <= 2 ? 'Sharp Slim Tailored' : (v === 3 ? 'Modern Structured Fit' : 'Relaxed Double-Breasted Drape'),
+        optionsLabel: 'Tailoring Tone',
+        options: ['Royal Indigo & Gold', 'Deep Emerald & Champagne', 'Burgundy & Rose', 'Midnight & Cyan'],
+        pricePerStep: 300,
+        products: [
+          { name: 'Structured Jewel-Tone Blazer + Trouser Suit', badge: 'Power Edit', rating: '4.9 ★', sold: '155+ sold', explanation: 'Crisp lapels and tailored trousers with a vivid colour twist.', basePrice: 2999, mrp: 4499 },
+          { name: 'Crisp Poplin Shirt & Tailored Pleat Pants', badge: 'Sharp Daily', rating: '4.8 ★', sold: '180+ sold', explanation: 'Clean formal foundation for offices, presentations, and dinners.', basePrice: 1699, mrp: 2499 },
+          { name: 'Double-Breasted Evening Jacket', badge: 'Statement Formal', rating: '4.9 ★', sold: '125+ sold', explanation: 'Strong shoulder line for formal receptions and evening events.', basePrice: 2499, mrp: 3699 }
+        ]
+      },
+      'casual-everyday': {
+        pageId: 'page-casual-everyday',
+        title: 'Casual & Lounge',
+        tagline: 'Everyday Tees, Relaxed Bottoms & Effortless All-Day Comfort',
+        overview: 'Easy-to-wear daily essentials with personality—never boring, always comfortable.',
+        scaleTitle: 'Comfort & Relax Index',
+        scaleUnit: ' Lv',
+        minVal: 1,
+        maxVal: 5,
+        stepVal: 1,
+        defaultVal: 3,
+        scaleCaption: (v) => v <= 2 ? 'Neat Everyday Casual' : (v === 3 ? 'Signature Relaxed Fit' : 'Ultra-Comfy Lounge Drape'),
+        optionsLabel: 'Colour Mood',
+        options: ['Hot Coral & Cream', 'Electric Blue & Sand', 'Lime Pop & Charcoal', 'Magenta & Lilac'],
+        pricePerStep: 140,
+        products: [
+          { name: 'Relaxed Wide-Leg Casual Trousers (Cream & Sand)', badge: 'Daily Staple', rating: '4.9 ★', sold: '290+ sold', explanation: 'Flowing everyday trousers that pair with tees, knits, and jackets.', basePrice: 1199, mrp: 1799 },
+          { name: 'Heavyweight Vivid Graphic Tee (Men & Women)', badge: 'Bold Basic', rating: '4.8 ★', sold: '230+ sold', explanation: 'High-density cotton tee with vibrant artwork.', basePrice: 899, mrp: 1399 },
+          { name: 'Soft Ribbed Lounge & Travel Set', badge: 'Comfort King', rating: '4.9 ★', sold: '175+ sold', explanation: 'Coordinated top and bottoms for road trips, lounging, and casual days.', basePrice: 1499, mrp: 2199 }
+        ]
+      },
+      'party-club': {
+        pageId: 'page-party-club',
+        title: 'Party & Nightlife',
+        tagline: 'High-Voltage Neon, Satin, Shimmer & After-Hours Showstoppers',
+        overview: 'Made to stand out under club lights, birthday nights, concerts, and celebratory evenings.',
+        scaleTitle: 'Nightlife Boldness',
+        scaleUnit: ' / 10',
+        minVal: 2,
+        maxVal: 10,
+        stepVal: 2,
+        defaultVal: 8,
+        scaleCaption: (v) => v <= 4 ? 'Chic Evening Glow' : (v <= 8 ? 'High-Energy Party Statement' : 'Maximum Spotlight Showstopper'),
+        optionsLabel: 'Night Colourway',
+        options: ['Hot Magenta & Silver', 'Cyber Cyan & Violet', 'Solar Gold & Crimson', 'Electric Lime & Black'],
+        pricePerStep: 220,
+        products: [
+          { name: 'Electric Magenta Satin & Mesh Party Set', badge: 'Nightlife Hit', rating: '4.9 ★', sold: '210+ sold', explanation: 'Luminous satin sheen and bold cut designed for parties and celebrations.', basePrice: 1699, mrp: 2599 },
+          { name: 'Cropped Iridescent & Metallic Party Jacket', badge: 'Spotlight', rating: '4.9 ★', sold: '165+ sold', explanation: 'Catches light with every move for night outs and concerts.', basePrice: 1999, mrp: 2999 },
+          { name: 'Asymmetric Neon Cut-Out Top & Flared Pant', badge: 'Bold Glam', rating: '4.8 ★', sold: '145+ sold', explanation: 'High-impact party silhouette for men & women.', basePrice: 1599, mrp: 2399 }
+        ]
+      },
+      'fashion-shows': {
+        pageId: 'page-fashion-shows',
+        title: 'Fashion Shows & Editorial',
+        tagline: 'Runway Silhouettes, Dramatic Capes, Avant-Garde Layering & Shoot Looks',
+        overview: 'Architectural pieces and bold colour combinations crafted for fashion shows, editorials, and creative showcases.',
+        scaleTitle: 'Runway Drama Scale',
+        scaleUnit: ' / 10',
+        minVal: 2,
+        maxVal: 10,
+        stepVal: 2,
+        defaultVal: 8,
+        scaleCaption: (v) => v <= 4 ? 'Subtle Editorial Edge' : (v <= 8 ? 'Runway-Ready Statement' : 'Full Avant-Garde Showstopper'),
+        optionsLabel: 'Runway Theme',
+        options: ['Prismatic Neon & Gold', 'Crimson & Cobalt Couture', 'Emerald & Magenta Avant-Garde', 'Obsidian & Liquid Chrome'],
+        pricePerStep: 350,
+        products: [
+          { name: 'Prismatic Sherpa & Wide-Leg Editorial Runway Look', badge: 'Runway Hero', rating: '5.0 ★', sold: '140+ sold', explanation: 'High-contrast layered editorial look built for stage lighting, shoots, and runway walks.', basePrice: 3499, mrp: 4999 },
+          { name: 'Sculpted Runway Cape-Blazer Ensemble', badge: 'Stage Drama', rating: '5.0 ★', sold: '115+ sold', explanation: 'Architectural shoulder and flowing cape silhouette for fashion shows and galas.', basePrice: 3899, mrp: 5499 },
+          { name: 'Color-Blocked Avant-Garde Trouser & Top Set', badge: 'Editorial', rating: '4.9 ★', sold: '130+ sold', explanation: 'Wild colour blocking and exaggerated proportions for bold fashion statements.', basePrice: 2799, mrp: 3999 }
+        ]
+      }
+    };
+
+    const pageInteractiveState = {};
+    Object.entries(DEPARTMENT_PAGES).forEach(([key, cfg]) => {
+      pageInteractiveState[key] = { scaleVal: cfg.defaultVal, optionIdx: 0, filterTag: 'all' };
+    });
+
+    let cart = JSON.parse(localStorage.getItem(CART_STORAGE_KEY) || '[]');
+    let placedOrders = JSON.parse(localStorage.getItem(ORDERS_STORAGE_KEY) || '[]');
+    let wishlist = JSON.parse(localStorage.getItem(WISHLIST_STORAGE_KEY) || '[]');
+
+    function formatINR(amount) {
+      return '₹' + Math.round(Number(amount) || 0).toLocaleString('en-IN');
+    }
+
+    function computeItemPrice(basePrice, pageKey, scaleVal) {
+      const cfg = DEPARTMENT_PAGES[pageKey];
+      const steps = (scaleVal - cfg.defaultVal) / cfg.stepVal;
+      return Math.max(499, Math.round(basePrice + steps * cfg.pricePerStep));
+    }
+
+    function toggleWishlist(pageKey, prodIdx) {
+      const id = `${pageKey}:${prodIdx}`;
+      const existing = wishlist.indexOf(id);
+      if (existing > -1) wishlist.splice(existing, 1);
+      else {
+        wishlist.push(id);
+        showToast('Saved to your Babushka wishlist ♥');
+      }
+      localStorage.setItem(WISHLIST_STORAGE_KEY, JSON.stringify(wishlist));
+      updateWishlistBadge();
+      if (DEPARTMENT_PAGES[pageKey]) renderDeptProducts(pageKey);
+      renderTrendingPicksOnly();
+    }
+
+    function updateWishlistBadge() {
+      const el = document.getElementById('wishlist-count-badge');
+      if (el) el.textContent = wishlist.length;
+    }
+
+    function updateOrdersBadge() {
+      ['orders-count-badge', 'orders-count-badge-cart'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = placedOrders.length;
+      });
+    }
+
+    function openWishlistModal() {
+      const modal = document.getElementById('wishlist-modal');
+      const box = document.getElementById('wishlist-items-container');
+      if (!wishlist.length) {
+        box.innerHTML = `<p class="text-xs text-[#e9d5ff]">No saved items yet. Tap ♥ on any piece to save it here.</p>`;
+      } else {
+        box.innerHTML = wishlist.map(entry => {
+          const [key, idxStr] = entry.split(':');
+          const cfg = DEPARTMENT_PAGES[key];
+          const prod = cfg && cfg.products[Number(idxStr)];
+          if (!prod) return '';
+          const st = pageInteractiveState[key];
+          const price = computeItemPrice(prod.basePrice, key, st.scaleVal);
+          const specs = `${st.scaleVal}${cfg.scaleUnit} • ${cfg.options[st.optionIdx]}`;
+          return `
+            <div class="bg-[#170824] border border-white/15 rounded-2xl p-3 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[10px] font-extrabold text-[#ffe066] uppercase">${cfg.title}</span>
+                <p class="text-xs font-bold text-white">${prod.name}</p>
+                <span class="font-runway text-lg font-extrabold gold-lime-text">${formatINR(price)}</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="addItemToCartAndRedirect('${cfg.title.replace(/'/g, "\\'")}', '${prod.name.replace(/'/g, "\\'")}', '${specs.replace(/'/g, "\\'")}', ${price}); closeWishlistModal();" class="vivid-btn text-[11px] font-extrabold px-3 py-1.5 rounded-lg">Add</button>
+                <button onclick="toggleWishlist('${key}', ${idxStr}); openWishlistModal();" class="text-xs text-[#ff8ab8] font-bold px-2">✕</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeWishlistModal() {
+      document.getElementById('wishlist-modal').classList.add('hidden');
+    }
+
+    function openOrdersModal() {
+      const modal = document.getElementById('orders-modal');
+      const box = document.getElementById('orders-history-container');
+      if (!placedOrders.length) {
+        box.innerHTML = `<p class="text-xs text-[#e9d5ff]">No orders placed yet. Add items to your bag and complete checkout to send your order to Makhosi (${MAKHOSI_DISPLAY_PHONE}).</p>`;
+      } else {
+        box.innerHTML = placedOrders.map(ord => `
+          <div class="bg-[#170824] border border-white/15 rounded-2xl p-4 space-y-2 text-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-2">
+              <div>
+                <strong class="text-[#ffe066]">Order #${ord.orderId}</strong> • <span class="text-[#e9d5ff]">${ord.timestamp}</span>
+              </div>
+              <span class="font-runway text-lg font-extrabold gold-lime-text">${formatINR(ord.totalInr)}</span>
+            </div>
+            <div class="text-[#e9d5ff]"><strong>Customer:</strong> ${ord.customerName} (${ord.customerPhone}) • <strong>Zone:</strong> ${ord.deliveryZone}</div>
+            <div class="space-y-1">
+              ${ord.items.map(it => `<div class="flex justify-between text-white/95"><span>${it.name} (${it.specs}) × ${it.qty}</span><span>${formatINR(it.price * it.qty)}</span></div>`).join('')}
+            </div>
+            <div class="pt-1 flex justify-end">
+              <a href="${buildMakhosiWhatsAppUrl(ord)}" class="vivid-btn text-[11px] font-extrabold px-3 py-1.5 rounded-lg">Send to Makhosi WhatsApp →</a>
+            </div>
+          </div>
+        `).join('');
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeOrdersModal() {
+      document.getElementById('orders-modal').classList.add('hidden');
+    }
+
+    function clearOrderHistory() {
+      placedOrders = [];
+      localStorage.setItem(ORDERS_STORAGE_KEY, JSON.stringify(placedOrders));
+      updateOrdersBadge();
+      renderPlacedOrderSlip();
+      openOrdersModal();
+    }
+
+    function openProductQuickView(pageKey, prodIdx) {
+      const cfg = DEPARTMENT_PAGES[pageKey];
+      const prod = cfg && cfg.products[prodIdx];
+      if (!prod) return;
+      const st = pageInteractiveState[pageKey];
+      const price = computeItemPrice(prod.basePrice, pageKey, st.scaleVal);
+      const mrp = computeItemPrice(prod.mrp || Math.round(prod.basePrice * 1.4), pageKey, st.scaleVal);
+      const specs = `${st.scaleVal}${cfg.scaleUnit} • ${cfg.options[st.optionIdx]}`;
+
+      document.getElementById('quickview-body').innerHTML = `
+        <span class="text-[10px] uppercase tracking-wider bg-[#ff2a85]/25 border border-[#ff70a6]/50 text-[#ffe066] px-3 py-1 rounded-full font-extrabold">
+          ${cfg.title} • ${prod.rating || '4.9 ★'} (${prod.sold || 'In Stock'})
+        </span>
+        <h3 class="font-runway text-2xl sm:text-3xl font-extrabold text-white leading-tight">${prod.name}</h3>
+        <p class="text-xs sm:text-sm text-[#f5ebff] leading-relaxed">${prod.explanation}</p>
+        <div class="bg-[#170824] border border-white/15 rounded-2xl p-4 space-y-2">
+          <div class="flex justify-between text-xs">
+            <span class="text-[#e9d5ff] font-semibold">Selected Style & Fit:</span>
+            <strong class="text-[#00f5d4]">${specs}</strong>
+          </div>
+          <div class="flex justify-between text-xs">
+            <span class="text-[#e9d5ff] font-semibold">Dispatch & Checkout:</span>
+            <strong class="text-white">Dehradun & Pan-India • WhatsApp to Makhosi</strong>
+          </div>
+          <div class="flex items-baseline justify-between pt-2 border-t border-white/15">
+            <span class="text-xs font-extrabold text-[#ffe066]">Price (INR ₹):</span>
+            <div>
+              <span class="text-xs line-through text-[#c4b5fd] mr-2">${formatINR(mrp)}</span>
+              <span class="font-runway text-3xl font-extrabold gold-lime-text">${formatINR(price)}</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <button onclick="redirectToPage('${pageKey}'); closeProductQuickView();" class="bg-white/15 hover:bg-white/25 text-white font-extrabold text-xs py-3 rounded-xl">
+            Customize Fit & Colour
+          </button>
+          <button onclick="addItemToCartAndRedirect('${cfg.title.replace(/'/g, "\\'")}', '${prod.name.replace(/'/g, "\\'")}', '${specs.replace(/'/g, "\\'")}', ${price}); closeProductQuickView();" class="vivid-btn font-extrabold text-xs py-3 rounded-xl">
+            Add to Bag & Checkout
+          </button>
+        </div>
+      `;
+      document.getElementById('product-quickview-modal').classList.remove('hidden');
+    }
+
+    function closeProductQuickView() {
+      document.getElementById('product-quickview-modal').classList.add('hidden');
+    }
+
+    function handleMarketplaceSearch(query) {
+      const q = (query || '').trim().toLowerCase();
+      const panel = document.getElementById('search-results-panel');
+      const grid = document.getElementById('search-results-grid');
+      const countEl = document.getElementById('search-results-count');
+      if (!q) {
+        panel.classList.add('hidden');
+        return;
+      }
+
+      const matches = [];
+      Object.entries(DEPARTMENT_PAGES).forEach(([key, cfg]) => {
+        const st = pageInteractiveState[key];
+        const specSummary = `${st.scaleVal}${cfg.scaleUnit} • ${cfg.options[st.optionIdx]}`;
+        cfg.products.forEach((prod, pIdx) => {
+          const hay = `${prod.name} ${prod.explanation} ${prod.badge} ${cfg.title}`.toLowerCase();
+          if (hay.includes(q)) {
+            matches.push({
+              pageKey: key,
+              pIdx,
+              dept: cfg.title,
+              name: prod.name,
+              specs: specSummary,
+              price: computeItemPrice(prod.basePrice, key, st.scaleVal)
+            });
+          }
+        });
+      });
+
+      panel.classList.remove('hidden');
+      countEl.textContent = `${matches.length} result${matches.length === 1 ? '' : 's'} for "${query.trim()}"`;
+
+      if (!matches.length) {
+        grid.innerHTML = `<div class="vivid-card rounded-xl p-4 text-xs text-[#e9d5ff] col-span-full">No pieces found for "${query.trim()}". Try coats, knit, summer, spring, formal, party, or runway.</div>`;
+        return;
+      }
+
+      grid.innerHTML = matches.slice(0, 12).map(m => `
+        <div class="vivid-card rounded-2xl p-3.5 flex flex-col justify-between gap-2">
+          <div>
+            <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#00f5d4]">${m.dept}</span>
+            <h4 onclick="openProductQuickView('${m.pageKey}', ${m.pIdx})" class="font-bold text-xs sm:text-sm text-white mt-0.5 leading-snug cursor-pointer hover:underline">${m.name}</h4>
+            <p class="text-[11px] text-[#e9d5ff] mt-0.5">${m.specs}</p>
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-runway text-xl font-extrabold gold-lime-text">${formatINR(m.price)}</span>
+            <button onclick="addItemToCartAndRedirect('${m.dept.replace(/'/g, "\\'")}', '${m.name.replace(/'/g, "\\'")}', '${m.specs.replace(/'/g, "\\'")}', ${m.price})" class="vivid-btn text-[11px] font-extrabold px-3 py-1.5 rounded-lg">
+              Add to Bag
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function clearMarketplaceSearch() {
+      ['marketplace-search-input', 'marketplace-search-input-mobile'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      document.getElementById('search-results-panel').classList.add('hidden');
+    }
+
+    function renderTrendingPicksOnly() {
+      const trendingGrid = document.getElementById('trending-picks-grid');
+      if (!trendingGrid) return;
+      const featuredKeys = [
+        { key: 'winter-coats', idx: 0, floatClass: 'float-a' },
+        { key: 'winter-coats', idx: 1, floatClass: 'float-b' },
+        { key: 'summer-resort', idx: 0, floatClass: 'float-c' },
+        { key: 'party-club', idx: 0, floatClass: 'float-a' }
+      ];
+      trendingGrid.innerHTML = featuredKeys.map(({ key, idx, floatClass }) => {
+        const cfg = DEPARTMENT_PAGES[key];
+        const st = pageInteractiveState[key];
+        const prod = cfg.products[idx];
+        const price = computeItemPrice(prod.basePrice, key, st.scaleVal);
+        const mrp = computeItemPrice(prod.mrp || Math.round(prod.basePrice * 1.4), key, st.scaleVal);
+        const specSummary = `${st.scaleVal}${cfg.scaleUnit} • ${cfg.options[st.optionIdx]}`;
+        const saved = wishlist.includes(`${key}:${idx}`);
+        return `
+          <div class="glass-vivid ${floatClass} rounded-3xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[10px] font-extrabold uppercase tracking-wider bg-[#28103d] border border-[#ffde59]/45 text-[#ffe066] px-2.5 py-0.5 rounded-full">
+                  ${prod.rating} • ${prod.sold}
+                </span>
+                <button onclick="toggleWishlist('${key}', ${idx})" class="text-sm font-bold ${saved ? 'text-[#ff5e9e]' : 'text-[#e9d5ff]'}">${saved ? '♥' : '♡'}</button>
+              </div>
+              <h3 onclick="openProductQuickView('${key}', ${idx})" class="font-runway text-xl font-extrabold text-white leading-snug cursor-pointer hover:underline">${prod.name}</h3>
+              <p class="text-xs text-[#e9d5ff] mt-1.5 leading-relaxed">${prod.explanation}</p>
+            </div>
+            <div class="pt-4">
+              <div class="flex items-baseline justify-between mb-3">
+                <span class="text-[11px] font-semibold text-[#00f5d4]">${specSummary}</span>
+                <div class="text-right">
+                  <span class="text-[11px] line-through text-[#c4b5fd] mr-1">${formatINR(mrp)}</span>
+                  <span class="font-runway text-2xl font-extrabold gold-lime-text">${formatINR(price)}</span>
+                </div>
+              </div>
+              <button onclick="addItemToCartAndRedirect('${cfg.title.replace(/'/g, "\\'")}', '${prod.name.replace(/'/g, "\\'")}', '${specSummary.replace(/'/g, "\\'")}', ${price})" class="w-full py-2.5 rounded-xl vivid-btn font-extrabold text-xs uppercase tracking-wider">
+                Add to Bag
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAllPages() {
+      renderTrendingPicksOnly();
+      renderStarLookbook();
+      updateOutfitBuilder();
+
+      const homeReviewsEl = document.getElementById('home-reviews-section');
+      if (homeReviewsEl) homeReviewsEl.innerHTML = buildReviewsHtml('home');
+
+      const cartReviewsEl = document.getElementById('cart-reviews-section');
+      if (cartReviewsEl) cartReviewsEl.innerHTML = buildReviewsHtml('cart');
+
+      const stylistReviewsEl = document.getElementById('stylist-reviews-section');
+      if (stylistReviewsEl) stylistReviewsEl.innerHTML = buildReviewsHtml('stylist-lookbook');
+
+      const homeGrid = document.getElementById('home-pages-grid');
+      const floatClasses = ['float-a', 'float-b', 'float-c'];
+      const extraLabCard = `
+        <div class="glass-vivid float-b rounded-3xl p-5 flex flex-col justify-between border border-[#00e5ff]/40">
+          <div>
+            <span class="text-[10px] uppercase tracking-wider bg-[#00e5ff]/20 border border-[#00e5ff]/50 text-[#00f5d4] px-2.5 py-0.5 rounded-full font-extrabold">
+              Star Styling • Babushka AI
+            </span>
+            <h3 class="font-runway text-2xl font-extrabold text-white mt-2.5">Star Style & AI Lab</h3>
+            <p class="text-xs text-[#ffe066] font-semibold mt-0.5">Red Carpet, Galas, Concerts & Occasion Formulas</p>
+            <p class="text-xs text-[#e9d5ff] mt-2 leading-relaxed">Explore celebrity-inspired styling across events and build custom outfits with Babushka AI.</p>
+          </div>
+          <button onclick="redirectToPage('stylist-lookbook')" class="mt-4 w-full py-2.5 rounded-xl cyan-btn font-extrabold text-xs uppercase tracking-wider">
+            Enter Star Style Lab →
+          </button>
+        </div>
+      `;
+
+      homeGrid.innerHTML = Object.entries(DEPARTMENT_PAGES).map(([key, cfg], i) => `
+        <div class="glass-vivid ${floatClasses[i % floatClasses.length]} rounded-3xl p-5 flex flex-col justify-between">
+          <div>
+            <span class="text-[10px] uppercase tracking-wider bg-[#28103d] border border-[#ff5e9e]/45 text-[#ffe066] px-2.5 py-0.5 rounded-full font-extrabold">
+              ${cfg.products.length} Looks • ${PAGE_REVIEWS[key] ? PAGE_REVIEWS[key].avgRating : '4.9 ★'}
+            </span>
+            <h3 class="font-runway text-2xl font-extrabold text-white mt-2.5">${cfg.title}</h3>
+            <p class="text-xs text-[#00f5d4] font-semibold mt-0.5">${cfg.tagline}</p>
+            <p class="text-xs text-[#e9d5ff] mt-2 leading-relaxed">${cfg.overview}</p>
+          </div>
+          <button onclick="redirectToPage('${key}')" class="mt-4 w-full py-2.5 rounded-xl vivid-btn font-extrabold text-xs uppercase tracking-wider">
+            Shop ${cfg.title} →
+          </button>
+        </div>
+      `).join('') + extraLabCard;
+
+      Object.entries(DEPARTMENT_PAGES).forEach(([key, cfg]) => {
+        const sec = document.getElementById(cfg.pageId);
+        const st = pageInteractiveState[key];
+        const pct = Math.min(100, Math.max(5, Math.round(((st.scaleVal - cfg.minVal) / (cfg.maxVal - cfg.minVal)) * 100)));
+
+        sec.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+            <div>
+              <a href="?page=home" onclick="onPageLink(event, 'home')" class="text-xs text-[#ffe066] hover:underline font-bold mb-1 inline-block">← All Collections</a>
+              <h2 class="font-runway text-3xl sm:text-5xl font-extrabold text-white">${cfg.title}</h2>
+              <p class="text-xs sm:text-sm text-[#e9d5ff] font-medium mt-0.5">${cfg.overview}</p>
+            </div>
+            <button onclick="redirectToPage('cart')" class="vivid-btn text-xs font-extrabold px-4 py-2.5 rounded-full flex items-center gap-1.5">
+              <span>🛍️</span>
+              <span>Bag (<span class="cart-count-badge">${getCartQty()}</span>)</span>
+            </button>
+          </div>
+
+          <div class="glass-vivid rounded-3xl p-5 sm:p-6 mb-5 grid lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-5 vivid-card rounded-2xl p-4 space-y-2.5">
+              <div class="flex items-baseline justify-between">
+                <span class="text-[11px] uppercase tracking-wider text-[#e9d5ff] font-bold">${cfg.scaleTitle}</span>
+                <span id="scale-readout-${key}" class="font-runway text-2xl font-extrabold gold-lime-text">${st.scaleVal}${cfg.scaleUnit}</span>
+              </div>
+              <div class="w-full h-3 bg-white/10 rounded-full overflow-hidden">
+                <div id="scale-bar-${key}" class="scale-bar-fill h-full bg-gradient-to-r from-[#ff2a85] via-[#ff8a00] to-[#00e5ff]" style="width:${pct}%"></div>
+              </div>
+              <p id="scale-desc-${key}" class="text-xs text-white font-semibold pt-0.5">
+                ${cfg.scaleCaption(st.scaleVal)}
+              </p>
+              <p class="text-xs text-[#00f5d4]">
+                ${cfg.optionsLabel}: <strong id="opt-readout-${key}" class="text-[#ffe066]">${cfg.options[st.optionIdx]}</strong>
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 space-y-4">
+              <div>
+                <div class="flex justify-between items-center mb-1.5">
+                  <label class="text-xs font-extrabold uppercase tracking-wider text-[#ffe066]">${cfg.scaleTitle}</label>
+                  <span id="scale-pill-${key}" class="text-xs font-bold bg-[#28103d] border border-[#ff5e9e]/50 text-white px-3 py-0.5 rounded-full">${st.scaleVal}${cfg.scaleUnit}</span>
+                </div>
+                <input
+                  type="range"
+                  min="${cfg.minVal}"
+                  max="${cfg.maxVal}"
+                  step="${cfg.stepVal}"
+                  value="${st.scaleVal}"
+                  oninput="updateDeptScale('${key}', this.value)"
+                  class="w-full accent-[#ff5e9e] cursor-pointer"
+                >
+              </div>
+
+              <div>
+                <span class="block text-xs font-extrabold uppercase tracking-wider text-[#ffe066] mb-2">${cfg.optionsLabel}</span>
+                <div class="flex flex-wrap gap-2">
+                  ${cfg.options.map((opt, idx) => `
+                    <button
+                      id="opt-btn-${key}-${idx}"
+                      onclick="updateDeptOption('${key}', ${idx})"
+                      class="px-3.5 py-2 rounded-xl text-xs font-bold border transition ${
+                        idx === st.optionIdx
+                          ? 'vivid-btn text-white border-[#ffe066]'
+                          : 'bg-[#28103d] text-white border-white/20 hover:bg-[#3a1759]'
+                      }"
+                    >
+                      ${opt}
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 mb-6 text-xs font-bold">
+            <span class="text-[#e9d5ff] uppercase tracking-wider text-[11px] mr-1">Filter:</span>
+            <button onclick="setDeptFilter('${key}', 'all')" class="filter-pill-${key} px-3.5 py-1.5 rounded-full vivid-btn text-white">All (${cfg.products.length})</button>
+            <button onclick="setDeptFilter('${key}', 'under2000')" class="filter-pill-${key} px-3.5 py-1.5 rounded-full bg-[#28103d] border border-white/20 text-white">Under ₹2,000</button>
+            <button onclick="setDeptFilter('${key}', 'toprated')" class="filter-pill-${key} px-3.5 py-1.5 rounded-full bg-[#28103d] border border-white/20 text-white">4.9★ & Above</button>
+          </div>
+
+          <div id="dept-items-${key}" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8"></div>
+
+          <div class="glass-vivid rounded-3xl p-5 sm:p-8 space-y-5">
+            ${buildReviewsHtml(key)}
+          </div>
+        `;
+
+        renderDeptProducts(key);
+      });
+    }
+
+    function setDeptFilter(key, tag) {
+      pageInteractiveState[key].filterTag = tag;
+      renderDeptProducts(key);
+    }
+
+    function updateDeptScale(key, rawVal) {
+      const cfg = DEPARTMENT_PAGES[key];
+      const val = parseFloat(rawVal);
+      pageInteractiveState[key].scaleVal = val;
+
+      const pct = Math.min(100, Math.max(5, Math.round(((val - cfg.minVal) / (cfg.maxVal - cfg.minVal)) * 100)));
+      document.getElementById(`scale-readout-${key}`).textContent = `${val}${cfg.scaleUnit}`;
+      document.getElementById(`scale-pill-${key}`).textContent = `${val}${cfg.scaleUnit}`;
+      document.getElementById(`scale-bar-${key}`).style.width = `${pct}%`;
+      document.getElementById(`scale-desc-${key}`).textContent = cfg.scaleCaption(val);
+
+      renderDeptProducts(key);
+      renderTrendingPicksOnly();
+    }
+
+    function updateDeptOption(key, idx) {
+      const cfg = DEPARTMENT_PAGES[key];
+      pageInteractiveState[key].optionIdx = idx;
+      document.getElementById(`opt-readout-${key}`).textContent = cfg.options[idx];
+
+      cfg.options.forEach((_, i) => {
+        const btn = document.getElementById(`opt-btn-${key}-${i}`);
+        if (btn) {
+          btn.className = `px-3.5 py-2 rounded-xl text-xs font-bold border transition ${
+            i === idx
+              ? 'vivid-btn text-white border-[#ffe066]'
+              : 'bg-[#28103d] text-white border-white/20 hover:bg-[#3a1759]'
+          }`;
+        }
+      });
+
+      renderDeptProducts(key);
+      renderTrendingPicksOnly();
+    }
+
+    function renderDeptProducts(key) {
+      const cfg = DEPARTMENT_PAGES[key];
+      const st = pageInteractiveState[key];
+      const selectedOpt = cfg.options[st.optionIdx];
+      const grid = document.getElementById(`dept-items-${key}`);
+      if (!grid) return;
+
+      const floatClasses = ['float-a', 'float-b', 'float-c'];
+      const filtered = cfg.products
+        .map((prod, origIdx) => ({ prod, origIdx, price: computeItemPrice(prod.basePrice, key, st.scaleVal) }))
+        .filter(({ prod, price }) => {
+          if (st.filterTag === 'under2000') return price < 2000;
+          if (st.filterTag === 'toprated') return (prod.rating || '').includes('4.9') || (prod.rating || '').includes('5.0');
+          return true;
+        });
+
+      grid.innerHTML = filtered.map(({ prod, origIdx, price }, i) => {
+        const mrp = computeItemPrice(prod.mrp || Math.round(prod.basePrice * 1.4), key, st.scaleVal);
+        const specSummary = `${st.scaleVal}${cfg.scaleUnit} • ${selectedOpt}`;
+        const saved = wishlist.includes(`${key}:${origIdx}`);
+        return `
+          <div class="glass-vivid ${floatClasses[i % floatClasses.length]} rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[10px] uppercase tracking-wider bg-[#28103d] border border-[#ff5e9e]/45 text-[#ffe066] px-2.5 py-0.5 rounded-full font-extrabold">
+                  ${prod.badge} • ${prod.rating || '4.9 ★'}
+                </span>
+                <div class="flex items-center gap-2">
+                  <span class="text-[11px] font-semibold text-[#00f5d4]">${specSummary}</span>
+                  <button onclick="toggleWishlist('${key}', ${origIdx})" class="text-sm font-bold ${saved ? 'text-[#ff5e9e]' : 'text-[#e9d5ff]'}">${saved ? '♥' : '♡'}</button>
+                </div>
+              </div>
+              <h4 onclick="openProductQuickView('${key}', ${origIdx})" class="font-runway text-xl font-extrabold text-white leading-snug cursor-pointer hover:underline">${prod.name}</h4>
+              <p class="text-xs sm:text-sm text-[#f5ebff] mt-1.5 mb-4 leading-relaxed">${prod.explanation}</p>
+            </div>
+
+            <div>
+              <div class="vivid-card rounded-2xl px-4 py-3 mb-3.5 flex items-baseline justify-between">
+                <span class="text-xs text-[#e9d5ff] font-semibold">Dehradun & India (₹)</span>
+                <div class="text-right">
+                  <span class="text-[11px] line-through text-[#c4b5fd] mr-1.5">${formatINR(mrp)}</span>
+                  <span class="font-runway text-2xl sm:text-3xl font-extrabold gold-lime-text">${formatINR(price)}</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <button onclick="openProductQuickView('${key}', ${origIdx})" class="col-span-1 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs">
+                  Details
+                </button>
+                <button
+                  onclick="addItemToCartAndRedirect('${cfg.title.replace(/'/g, "\\'")}', '${prod.name.replace(/'/g, "\\'")}', '${specSummary.replace(/'/g, "\\'")}', ${price})"
+                  class="col-span-2 py-3 rounded-xl vivid-btn font-extrabold text-xs uppercase tracking-wider"
+                >
+                  Add to Bag
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function getCartQty() {
+      return cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    function saveCartState() {
+      localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function saveOrdersState() {
+      localStorage.setItem(ORDERS_STORAGE_KEY, JSON.stringify(placedOrders));
+      updateOrdersBadge();
+      renderPlacedOrderSlip();
+    }
+
+    function addItemToCartAndRedirect(department, name, specs, price) {
+      const idx = cart.findIndex(c => c.department === department && c.name === name && c.specs === specs);
+      if (idx > -1) {
+        cart[idx].qty += 1;
+      } else {
+        cart.push({ department, name, specs, price, qty: 1 });
+      }
+      saveCartState();
+      redirectToPage('cart');
+    }
+
+    function updateCartItemQty(idx, delta) {
+      if (!cart[idx]) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCartState();
+    }
+
+    function removeCartItem(idx) {
+      cart.splice(idx, 1);
+      saveCartState();
+    }
+
+    function clearCartItems() {
+      cart = [];
+      saveCartState();
+    }
+
+    function formatOrderTextForMakhosi(order) {
+      const lines = [
+        `*BABUSHKA BY MAKHOSI (DEHRADUN) — NEW ORDER (#${order.orderId})*`,
+        `*Customer Name:* ${order.customerName}`,
+        `*Customer Phone:* ${order.customerPhone}`,
+        `*Delivery Zone:* ${order.deliveryZone}`,
+        `*Address:* ${order.streetAddress}`,
+        `*Size / Styling / Event Notes:* ${order.notes}`,
+        `*Payment Mode:* ${order.paymentMode}`,
+        ``,
+        `*Ordered Pieces:*`
+      ];
+      order.items.forEach((item, i) => {
+        lines.push(`${i + 1}. [${item.department}] ${item.name} (${item.specs}) x ${item.qty} = ${formatINR(item.price * item.qty)}`);
+      });
+      lines.push(``);
+      lines.push(`*Total Items:* ${order.totalQty}`);
+      lines.push(`*Total Payable (INR): ${formatINR(order.totalInr)}*`);
+      return lines.join('\n');
+    }
+
+    function buildMakhosiWhatsAppUrl(order) {
+      return `https://api.whatsapp.com/send?phone=${MAKHOSI_WHATSAPP_NUMBER}&text=${encodeURIComponent(formatOrderTextForMakhosi(order))}`;
+    }
+
+    function completeCheckoutAndDispatchWhatsApp() {
+      const errEl = document.getElementById('checkout-error-msg');
+      errEl.classList.add('hidden');
+      errEl.textContent = '';
+
+      if (!cart.length) {
+        errEl.textContent = 'Your bag is empty. Please add an outfit or piece before checking out.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      const customerName = document.getElementById('checkout-full-name').value.trim();
+      const customerPhone = document.getElementById('checkout-phone').value.trim();
+      const deliveryZone = document.getElementById('checkout-zone').value;
+      const streetAddress = document.getElementById('checkout-street-address').value.trim();
+      const notes = document.getElementById('checkout-notes').value.trim() || 'None';
+      const paymentMode = 'Cash / UPI on Delivery (INR ₹)';
+
+      if (!customerName || !customerPhone || !streetAddress) {
+        errEl.textContent = 'Please fill in your Full Name, Phone / WhatsApp, and Full Delivery Address.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      const totalQty = getCartQty();
+      const totalInr = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const orderId = 'BB-' + Math.floor(100000 + Math.random() * 900000);
+      const timestamp = new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' });
+
+      const newOrder = {
+        orderId,
+        timestamp,
+        customerName,
+        customerPhone,
+        deliveryZone,
+        streetAddress,
+        notes,
+        paymentMode,
+        totalQty,
+        totalInr,
+        items: cart.map(i => ({ ...i }))
+      };
+
+      placedOrders.unshift(newOrder);
+      cart = [];
+      saveCartState();
+      saveOrdersState();
+
+      const waUrl = buildMakhosiWhatsAppUrl(newOrder);
+      window.location.href = waUrl;
+    }
+
+    function copyOrderDetailsText(orderId) {
+      const ord = placedOrders.find(o => o.orderId === orderId);
+      if (!ord) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(formatOrderTextForMakhosi(ord)).catch(() => {});
+      }
+      const btn = document.getElementById(`copy-order-btn-${orderId}`);
+      if (btn) {
+        btn.textContent = '✓ Copied';
+        setTimeout(() => { btn.textContent = 'Copy Order Form'; }, 2000);
+      }
+    }
+
+    function renderPlacedOrderSlip() {
+      const container = document.getElementById('placed-order-slip-container');
+      if (!container) return;
+
+      if (!placedOrders.length) {
+        container.innerHTML = '';
+        return;
+      }
+
+      const latest = placedOrders[0];
+      const waUrl = buildMakhosiWhatsAppUrl(latest);
+
+      container.innerHTML = `
+        <div class="vivid-card rounded-2xl p-5 sm:p-6 border-2 border-[#ffe066] space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-3">
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-[#00f5d4] font-extrabold">Order #${latest.orderId} • ${latest.timestamp}</span>
+              <h4 class="font-runway text-xl sm:text-2xl font-extrabold text-white">Order Ready for Makhosi (${latest.paymentMode})</h4>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button id="copy-order-btn-${latest.orderId}" onclick="copyOrderDetailsText('${latest.orderId}')" class="bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold px-3.5 py-2 rounded-xl">
+                Copy Order Form
+              </button>
+              <a href="${waUrl}" class="vivid-btn text-xs font-extrabold px-4 py-2 rounded-xl inline-flex items-center gap-1.5">
+                <span>Send to Makhosi (${MAKHOSI_DISPLAY_PHONE}) →</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#f5ebff] bg-[#140720] p-3.5 rounded-xl border border-white/10">
+            <div><strong>Customer:</strong> ${latest.customerName}</div>
+            <div><strong>Phone:</strong> ${latest.customerPhone}</div>
+            <div><strong>Zone:</strong> ${latest.deliveryZone}</div>
+            <div><strong>Payment Mode:</strong> ${latest.paymentMode}</div>
+            <div class="sm:col-span-2"><strong>Address:</strong> ${latest.streetAddress}</div>
+            <div class="sm:col-span-2"><strong>Notes:</strong> ${latest.notes}</div>
+          </div>
+
+          <div class="space-y-1.5">
+            ${latest.items.map(it => `
+              <div class="flex justify-between text-xs bg-white/5 px-3.5 py-2 rounded-xl border border-white/10">
+                <span><strong>${it.name}</strong> (${it.specs}) × ${it.qty}</span>
+                <strong class="text-[#ffe066]">${formatINR(it.price * it.qty)}</strong>
+              </div>
+            `).join('')}
+            <div class="flex justify-between items-baseline pt-2 border-t border-white/15">
+              <span class="text-xs font-extrabold text-white">Total Payable (INR ₹):</span>
+              <span class="font-runway text-3xl font-extrabold gold-lime-text">${formatINR(latest.totalInr)}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function updateCartUI() {
+      const totalQty = getCartQty();
+      document.querySelectorAll('.cart-count-badge').forEach(el => {
+        el.textContent = totalQty;
+      });
+
+      const listEl = document.getElementById('cart-contents-list');
+      const qtyEl = document.getElementById('cart-total-qty');
+      const totalEl = document.getElementById('cart-total-inr');
+      if (!listEl) return;
+
+      if (!cart.length) {
+        listEl.innerHTML = `
+          <div class="vivid-card border-dashed border-[#ffde59]/40 rounded-2xl p-8 text-center space-y-3">
+            <p class="text-sm font-bold text-white">Your bag is empty.</p>
+            <div class="flex flex-wrap justify-center gap-2 pt-1 text-xs font-bold">
+              <button onclick="redirectToPage('winter-coats')" class="vivid-btn px-3.5 py-2 rounded-xl">Winter Coats & Knits</button>
+              <button onclick="redirectToPage('summer-resort')" class="cyan-btn px-3.5 py-2 rounded-xl">Summer & Resort</button>
+              <button onclick="redirectToPage('party-club')" class="bg-[#28103d] border border-white/25 text-white px-3.5 py-2 rounded-xl">Party & Nightlife</button>
+              <button onclick="redirectToPage('fashion-shows')" class="bg-[#28103d] border border-white/25 text-white px-3.5 py-2 rounded-xl">Fashion Shows</button>
+            </div>
+          </div>
+        `;
+        qtyEl.textContent = '0';
+        totalEl.textContent = '₹0';
+        return;
+      }
+
+      let grandTotal = 0;
+      listEl.innerHTML = cart.map((item, idx) => {
+        const lineTotal = item.price * item.qty;
+        grandTotal += lineTotal;
+        return `
+          <div class="vivid-card rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] uppercase tracking-wider bg-[#ff2a85]/25 text-[#ffe066] px-2.5 py-0.5 rounded-full font-extrabold">
+                ${item.department}
+              </span>
+              <h4 class="font-bold text-sm sm:text-base text-white mt-1">${item.name}</h4>
+              <p class="text-xs text-[#e9d5ff] mt-0.5">${item.specs} • ${formatINR(item.price)} each</p>
+            </div>
+
+            <div class="flex items-center justify-between sm:justify-end gap-3">
+              <div class="flex items-center bg-[#140720] border border-white/25 rounded-xl">
+                <button onclick="updateCartItemQty(${idx}, -1)" class="px-3 py-1.5 text-xs font-extrabold text-white">−</button>
+                <span class="px-2.5 text-xs font-extrabold text-[#ffe066]">${item.qty}</span>
+                <button onclick="updateCartItemQty(${idx}, 1)" class="px-3 py-1.5 text-xs font-extrabold text-white">+</button>
+              </div>
+              <span class="font-runway text-xl font-extrabold gold-lime-text min-w-[84px] text-right">${formatINR(lineTotal)}</span>
+              <button onclick="removeCartItem(${idx})" class="text-xs text-[#ff8ab8] hover:underline font-bold px-2">✕</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      qtyEl.textContent = totalQty;
+      totalEl.textContent = formatINR(grandTotal);
+    }
+
+    // ==================== BABUSHKA AI — ADVANCED FASHION & STAR STYLIST ====================
+    let babushkaMode = 'stylist';
+    let babushkaTurnCounter = 0;
+
+    const BABUSHKA_GREETINGS = {
+      stylist: 'Hey! I’m <strong>Babushka AI</strong>—created for <strong>Makhosi (@babushka_boi2.0)</strong> in <strong>Dehradun</strong>. Ask me how to style <strong>winter coats, motif knits, summer linen, spring streetwear, formals, casuals, party fits & runway looks</strong> in <strong>₹ Rupees</strong>, or ask for celebrity-inspired styling formulas!',
+      stars: 'Welcome to <strong>Babushka Star & Red Carpet Mode</strong>! Tell me an event or icon (like <strong>A$AP Rocky, Zendaya, Rihanna, Ranveer Singh, Kendall Jenner, Alia Bhatt</strong>) and I’ll break down the silhouette, colour clash/harmony, and layering formula.',
+      seasons: '<strong>All-Season & Dehradun Weather Mode</strong> active! From chilly winter mountain layers to bright summer resort fits and spring reel looks, I’ll tune every outfit to temperature and vibe.',
+      shopping: `<strong>₹ Shop & Fit Mode</strong> active! All prices are in <strong>Indian Rupees (₹)</strong> with dispatch from <strong>Dehradun</strong> across India. Checkout sends your full order directly to <strong>Makhosi (${MAKHOSI_DISPLAY_PHONE})</strong> on WhatsApp.`
+    };
+
+    function setBabushkaMode(mode) {
+      babushkaMode = mode;
+      appendBabushkaBubble(BABUSHKA_GREETINGS[mode] || BABUSHKA_GREETINGS.stylist, 'babushka', 'stylist-lookbook');
+    }
+
+    function toggleBabushkaChat(forceOpen) {
+      const win = document.getElementById('babushka-chat-window');
+      if (!win) return;
+      if (typeof forceOpen === 'boolean') {
+        win.classList.toggle('hidden', !forceOpen);
+      } else {
+        win.classList.toggle('hidden');
+      }
+      if (!win.classList.contains('hidden')) {
+        const box = document.getElementById('babushka-messages');
+        if (box && !box.children.length) {
+          appendBabushkaBubble(BABUSHKA_GREETINGS[babushkaMode], 'babushka', 'stylist-lookbook');
+        }
+        const inp = document.getElementById('babushka-input');
+        if (inp) inp.focus();
+      }
+    }
+
+    function appendBabushkaBubble(htmlContent, sender, actionPage) {
+      const box = document.getElementById('babushka-messages');
+      if (!box) return;
+      const div = document.createElement('div');
+      if (sender === 'user') {
+        div.className = 'ml-auto max-w-[85%] vivid-btn text-white rounded-2xl rounded-br-sm px-3.5 py-2 leading-relaxed font-semibold';
+        div.textContent = htmlContent;
+      } else {
+        div.className = 'mr-auto max-w-[94%] bg-[#240e38] border border-[#ff70a6]/40 text-white rounded-2xl rounded-bl-sm p-3 leading-relaxed space-y-2 shadow-md';
+        div.innerHTML = `<div class="space-y-1.5">${htmlContent}</div>` + (actionPage
+          ? `<button onclick="redirectToPage('${actionPage}'); toggleBabushkaChat(false);" class="cyan-btn text-[11px] font-extrabold px-3 py-1.5 rounded-lg inline-block">Explore ${DEPARTMENT_PAGES[actionPage] ? DEPARTMENT_PAGES[actionPage].title : actionPage === 'stylist-lookbook' ? 'Star Style & AI Lab' : 'Bag & ₹ Checkout'} →</button>`
+          : '');
+      }
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function pickVariant(arr) {
+      babushkaTurnCounter += 1;
+      return arr[(babushkaTurnCounter - 1) % arr.length];
+    }
+
+    function generateBabushkaReply(rawPrompt) {
+      const p = rawPrompt.toLowerCase();
+
+      if (/(star|celebrity|rocky|zendaya|rihanna|ranveer|kendall|alia|gala|met|red carpet|icon|famous|reel)/.test(p)) {
+        const variants = [
+          `<p><strong>Star Gala & Runway Formula (Zendaya / Ranveer / Rocky Energy):</strong></p>
+           <p>• <strong>Silhouette:</strong> Pair a bold structured coat or cape-blazer with clean wide-leg trousers so the shape reads from across the room.</p>
+           <p>• <strong>Vivid Colour Move:</strong> Anchor with deep obsidian or emerald, then strike with <strong>electric magenta</strong> or <strong>solar gold</strong> accessories.</p>
+           <p>• <strong>Finishing Rule:</strong> One hero statement piece + sleek footwear + confident posture.</p>`,
+          `<p><strong>Street-to-Stage Star Look (A$AP Rocky & Rihanna Vibe):</strong></p>
+           <p>• <strong>Layering:</strong> Start with a crisp collared shirt or fitted tank, add a <strong>motif knit or cropped jacket</strong>, and throw on a long overcoat for drama.</p>
+           <p>• <strong>Color Clash:</strong> Mix <strong>hot pink, cyan, and warm gold</strong>—keep the cut intentional so vibrant colours look high-fashion, never messy.</p>`,
+          `<p><strong>Film Premiere & VIP Night Look:</strong></p>
+           <p>• Go monochrome on the base (ivory or charcoal) and bring in <strong>jewel tones (magenta, cobalt, gold)</strong> via your jacket, lapels, or statement rings.</p>`
+        ];
+        return { reply: pickVariant(variants), page: 'stylist-lookbook' };
+      }
+
+      if (/(coat|winter|knit|sweater|cold|dehradun|mussoorie|sherpa|fleece|trench)/.test(p)) {
+        const variants = [
+          `<p><strong>Winter Coat & Knit Styling (Dehradun & Mountain Chill):</strong></p>
+           <p>• <strong>Rule of Three:</strong> Base shirt/tee + mid-layer <strong>motif knit or fleece</strong> + structured <strong>trench/overcoat</strong> (from <strong>₹1,799</strong>).</p>
+           <p>• <strong>Proportion Check:</strong> Wide trousers balance a boxy coat; keep the neckline clean with a collar or turtleneck.</p>`,
+          `<p><strong>Cold-Weather Colour Play:</strong></p>
+           <p>• Chilly weather loves <strong>gold, sage, burgundy, and charcoal</strong>—add a bright magenta or cyan accent so winter outfits stay alive on camera.</p>`
+        ];
+        return { reply: pickVariant(variants), page: 'winter-coats' };
+      }
+
+      if (/(summer|spring|resort|linen|pool|beach|hot|sun)/.test(p)) {
+        const variants = [
+          `<p><strong>Summer & Spring Vivid Styling:</strong></p>
+           <p>• Choose breathable weaves (linen blends, open knits, relaxed trousers) in <strong>turquoise, tangerine, fuchsia, and citrus gold</strong>.</p>
+           <p>• Let the fabric move—unbuttoned shirts and wide-leg cuts keep you cool while looking styled.</p>`
+        ];
+        return { reply: pickVariant(variants), page: 'summer-resort' };
+      }
+
+      if (/(formal|suit|blazer|office|meeting|party|club|night|event|occasion|wedding|sangeet)/.test(p)) {
+        const variants = [
+          `<p><strong>Formal & Party Occasion Styling:</strong></p>
+           <p>• <strong>Formal / Evening:</strong> Sharp blazer or tailored suit + rich jewel/gold detail + clean shoes.</p>
+           <p>• <strong>Party / Nightlife:</strong> Satin, metallic, or vivid colour-blocked sets that pop under warm & neon lights.</p>
+           <p>• Tell me your exact event (wedding sangeet, club night, college fest, or boardroom) and I’ll tailor it!</p>`
+        ];
+        return { reply: pickVariant(variants), page: 'party-club' };
+      }
+
+      if (/(price|rupee|inr|₹|order|buy|makhosi|whatsapp|instagram|ig|india|dehradun|ship|deliver)/.test(p)) {
+        return {
+          reply: `<p><strong>Ordering with Makhosi (Dehradun & Pan-India in ₹):</strong></p>
+                  <p>• Every item is priced in <strong>Indian Rupees (₹)</strong>. Add pieces to your Bag, enter your Dehradun or India address, and send straight to <strong>Makhosi (${MAKHOSI_DISPLAY_PHONE})</strong> on WhatsApp.</p>
+                  <p>• Check out Makhosi’s reels & looks on Instagram: <a href="${MAKHOSI_INSTAGRAM_URL}" target="_blank" class="underline text-[#ffe066]">@babushka_boi2.0</a>.</p>`,
+          page: 'cart'
+        };
+      }
+
+      const smartFallbacks = [
+        `<p><strong>Babushka AI Style Tip:</strong> Great outfits balance <strong>structure</strong> (coats, blazers, tailored trousers) with <strong>vivid colour energy</strong> (magenta, cyan, gold, emerald). Which season or occasion are you dressing for?</p>`,
+        `<p><strong>Babushka AI Breakdown:</strong> Try pairing a bold top or knit with relaxed wide-leg bottoms, or ask me how a celebrity would style your exact event!</p>`,
+        `<p><strong>Babushka AI Ready:</strong> Ask me about <em>winter coats, summer resort looks, spring streetwear, formal tailoring, casuals, party fits, fashion shows</em>, or <em>star styling</em> in <strong>₹ Rupees</strong>!</p>`
+      ];
+      return { reply: pickVariant(smartFallbacks), page: 'stylist-lookbook' };
+    }
+
+    function askBabushkaQuick(promptText) {
+      toggleBabushkaChat(true);
+      appendBabushkaBubble(promptText, 'user');
+      const res = generateBabushkaReply(promptText);
+      setTimeout(() => appendBabushkaBubble(res.reply, 'babushka', res.page), 160);
+    }
+
+    function submitBabushkaForm(event) {
+      event.preventDefault();
+      const inp = document.getElementById('babushka-input');
+      if (!inp) return;
+      const val = inp.value.trim();
+      if (!val) return;
+      appendBabushkaBubble(val, 'user');
+      inp.value = '';
+      const res = generateBabushkaReply(val);
+      setTimeout(() => appendBabushkaBubble(res.reply, 'babushka', res.page), 160);
+    }
+
+    const VALID_PAGES = [
+      'home',
+      'winter-coats',
+      'summer-resort',
+      'spring-street',
+      'formal-tailoring',
+      'casual-everyday',
+      'party-club',
+      'fashion-shows',
+      'stylist-lookbook',
+      'cart'
+    ];
+
+    function getCurrentPageFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const p = params.get('page');
+      if (p && VALID_PAGES.includes(p)) return p;
+      const h = window.location.hash.replace('#', '');
+      if (h && VALID_PAGES.includes(h)) return h;
+      return 'home';
+    }
+
+    function redirectToPage(page) {
+      const target = VALID_PAGES.includes(page) ? page : 'home';
+      const url = new URL(window.location.href);
+      url.searchParams.set('page', target);
+      url.hash = '';
+      try {
+        window.history.pushState({ page: target }, '', url.toString());
+        renderActivePage(target);
+      } catch (_) {
+        window.location.assign(url.toString());
+      }
+    }
+
+    function onPageLink(event, page) {
+      if (event && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
+      if (event) event.preventDefault();
+      redirectToPage(page);
+    }
+
+    function renderActivePage(target) {
+      document.querySelectorAll('.store-page').forEach(s => s.classList.remove('active'));
+      const activeSection = document.getElementById(`page-${target}`);
+      if (activeSection) activeSection.classList.add('active');
+
+      document.querySelectorAll('.nav-page-link').forEach(link => {
+        const isSel = link.getAttribute('data-nav-page') === target;
+        link.classList.toggle('vivid-btn', isSel);
+        link.classList.toggle('text-white', isSel);
+        link.classList.toggle('bg-[#28103d]', !isSel);
+        link.classList.toggle('text-[#fff8f2]', !isSel);
+      });
+
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    window.addEventListener('popstate', () => {
+      renderActivePage(getCurrentPageFromUrl());
+    });
+
+    renderAllPages();
+    updateCartUI();
+    updateWishlistBadge();
+    updateOrdersBadge();
+    renderPlacedOrderSlip();
+    renderActivePage(getCurrentPageFromUrl());
+  </script>
+</body>
+                                                              </html>
